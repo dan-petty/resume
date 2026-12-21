@@ -2,3 +2,4 @@
 # The repository owns this file after the first copy: add its own entries below.
 .data/
 .venv/
+build/
