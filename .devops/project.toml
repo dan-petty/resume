@@ -4,3 +4,7 @@
 # that order, and owns each key ("Project profile" in the CONTEXT.md of devops-cli). A new
 # repository has no fact that detection does not find, so the file holds no key. Add a key only
 # when detection gives a wrong value.
+
+# The Pages site shows only the resume. These documents stay in the repository.
+[docs]
+unpublished = ["AGENTS.md", "CHANGELOG.md", "CONTRIBUTING.md"]
