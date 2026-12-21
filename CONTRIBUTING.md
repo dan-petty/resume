@@ -1,0 +1,52 @@
+# Build and change the resume
+
+This repository holds the resume of Daniel Petty as versioned source. One YAML file holds the content. [RenderCV](https://docs.rendercv.com) builds the PDF and the Markdown page from it.
+
+Read the resume:
+
+- [The page](https://dan-petty.github.io/resume/) of the latest commit. It is the home page of the site and the `README.md` of the repository.
+- [The PDF](https://github.com/dan-petty/resume/releases/latest/download/daniel-petty-resume.pdf) of the latest release.
+
+## Files
+
+| File | Holds |
+| :--- | :--- |
+| `resume.yaml` | The content, the design and the build settings. Edit this file to change the resume. |
+| `README.md` | The Markdown page that RenderCV writes. Do not edit it by hand. |
+| `markdown/Header.j2.md` | The template of the head of `README.md`: the title, the headline, the contact lines and the link to the PDF. |
+| `build/` | The PDF and the Typst source that RenderCV writes. Git does not hold this folder. |
+| `Makefile` | The build commands and the RenderCV version. |
+| `.github/workflows/publish.yml` | The job that builds the PDF of a release and attaches it. |
+
+RenderCV reads a template from a folder `markdown/` next to `resume.yaml` before its own template of the same name. Thus `markdown/Header.j2.md` replaces only the head of the page, and the sections come from the templates of RenderCV.
+
+## Build
+
+The build uses the `rendercv` command of `PATH`, which the devtools image holds. On a host with no such command, the build needs [uv](https://docs.astral.sh/uv/) and runs the fixed version of RenderCV.
+
+```bash
+make resume   # write build/daniel-petty-resume.pdf and README.md
+make check    # fail when README.md is not the output of resume.yaml
+```
+
+## Change the resume
+
+1. Edit `resume.yaml`.
+2. Run `make resume` and read the PDF.
+3. Commit `resume.yaml` and `README.md` together.
+
+After the merge to `main`, the workflow `Pages` publishes `README.md` as the home page of the site.
+
+## Release
+
+Each version of the resume is a release with a tag and a PDF.
+
+1. After a merge to `main` with a `feat` or `fix` change, release-please opens a release pull request. It holds the next version and the change log.
+2. GitHub merges that pull request when its checks pass (auto-merge), with no step of a person. The merge creates a draft release with its tag.
+3. The job `PDF` of `.github/workflows/publish.yml` builds `daniel-petty-resume.pdf` from the commit of the tag, attaches it to the draft and publishes the release.
+
+A published release takes no more files, so the release stays a draft until the PDF is attached.
+
+## Design
+
+The colors of the PDF are the light values of the [devops-cli design tokens](https://github.com/dan-petty/devops-cli/blob/main/docs/DESIGN.md): `color.fg` for the text, `color.accent` for the name, the section titles and the links, and `color.fg-muted` for the footer. The font is Source Sans 3.
