@@ -1,0 +1,32 @@
+name: Labels
+
+# The reusable workflow labels.yml of dan-petty/github-workflows creates each label of
+# .github/labels.yml that GitHub lacks, and sets the color and the description of each label that
+# differs. It deletes no label. It runs on each push to main that changes the labels file or this
+# file, and on each manual run. The input runs-on takes the repository variable RUNNER. When it is
+# not set, the job runs on ubuntu-26.04. The job needs the two permissions that this caller grants.
+# The caller pins the commit of the release tag of dan-petty/github-workflows that rendered this
+# file, with the tag in a comment: the form of a digest pin of the github-actions manager of
+# Renovate. Only `copier update` changes both: Renovate leaves this pin to the template.
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - .github/labels.yml
+      - .github/workflows/labels.yml
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  labels:
+    name: Labels
+    # The pin of a long tag can be longer than 120 characters.
+    # yamllint disable-line rule:line-length
+    uses: dan-petty/github-workflows/.github/workflows/labels.yml@7ba15e25e5f779a45d2732a3dcf16d1cf11543d0 # v0.22.14
+    permissions:
+      contents: read # Read the file .github/labels.yml through the API.
+      issues: write # Create and update the labels.
+    with:
+      runs-on: ${{ vars.RUNNER }}

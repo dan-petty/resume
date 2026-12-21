@@ -1,0 +1,30 @@
+name: PR Title
+
+# release-please reads the title of each squash commit on main as a Conventional Commit, so the
+# reusable workflow pr-title.yml of dan-petty/github-workflows checks the title of each pull request
+# into main with `cz check` of commitizen. A scope can be any name, and the job takes no list of
+# scopes. commitizen reads the configuration file of the repository when it has one, and uses its
+# defaults when it has none. The input runs-on takes the repository variable RUNNER. When it is not
+# set, the check runs on ubuntu-26.04.
+# The caller pins the commit of the release tag of dan-petty/github-workflows that rendered this
+# file, with the tag in a comment: the form of a digest pin of the github-actions manager of
+# Renovate. Only `copier update` changes both: Renovate leaves this pin to the template.
+on:
+  pull_request:
+    types: [opened, edited, synchronize, reopened]
+    branches:
+      - main
+
+permissions: {}
+
+jobs:
+  pr-title:
+    name: PR title
+    # The pin of a long tag can be longer than 120 characters.
+    # yamllint disable-line rule:line-length
+    uses: dan-petty/github-workflows/.github/workflows/pr-title.yml@7ba15e25e5f779a45d2732a3dcf16d1cf11543d0 # v0.22.14
+    permissions:
+      contents: read # Check out the repository.
+    with:
+      runs-on: ${{ vars.RUNNER }}
+      container: ${{ vars.RUNNER == '' }}

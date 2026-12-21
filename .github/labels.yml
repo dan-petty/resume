@@ -1,0 +1,31 @@
+# The labels of this repository only. The workflow Labels creates and updates each label of this
+# file on each push to main that changes it: it sets the color and the description, and deletes no
+# label (.github/workflows/labels.yml). The workflow labels, such as type/* and status/*, still come
+# from devops-cli. Intake gives an issue the scope/* label of its Conventional Commit scope. The
+# Copier answer `scopes` gives these scope/* labels. The PR title check runs `cz check`, which
+# accepts any scope, takes no list of scopes and reads no labels file.
+# Each scope/* label is gray (DCDCD6), as in devops-cli. The template writes this file from the
+# answers scopes, scope_descriptions and extra_labels: change a scope, its description or a label
+# of this repository that is not a scope with `copier update --data scopes=<scopes>`,
+# `--data scope_descriptions=<mapping>` or `--data extra_labels=<mapping>`, not here.
+
+- name: "scope/ci"
+  color: "DCDCD6"
+  description: "GitHub Actions workflows and pre-commit hooks"
+
+- name: "scope/deps"
+  color: "DCDCD6"
+  description: "Dependency pins and the updates of Renovate"
+
+- name: "scope/docs"
+  color: "DCDCD6"
+  description: "README and other documents"
+
+# release-please finds its release pull request by these labels.
+- name: "autorelease: pending"
+  color: "DCDCD6"
+  description: "The release pull request that release-please keeps open"
+
+- name: "autorelease: tagged"
+  color: "DCDCD6"
+  description: "A release pull request whose release release-please created"
