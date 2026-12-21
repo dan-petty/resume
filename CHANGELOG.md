@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.4.0](https://github.com/dan-petty/resume/compare/v0.3.0...v0.4.0) (2026-12-21)
+
+
+### Features
+
+* publish only the resume on the Pages site ([#18](https://github.com/dan-petty/resume/issues/18)) ([d7bad98](https://github.com/dan-petty/resume/commit/d7bad98014808de205b56a48e606440c6555393b8b534734390c64f4f9c34c22))
+
 ## [0.3.0](https://github.com/dan-petty/resume/compare/v0.2.0...v0.3.0) (2026-12-21)
 
 
