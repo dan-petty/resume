@@ -9,7 +9,8 @@
 schema: spec-driven
 
 context: |
-  Product: <one line: what this repository makes, for whom, and its main constraints>.
+  Product: the resume of Daniel Petty as versioned source, for a reader of the Pages site and of each release.
+  RenderCV builds the PDF and the Markdown page README.md from the one file resume.yaml; no person edits the output.
   One roadmap item is one GitHub issue, one change named <issue>-<slug>, for example 12-health-check, and one
   pull request into main that closes the issue. An issue too large for one pull request becomes sub-issues,
   each with its own change.

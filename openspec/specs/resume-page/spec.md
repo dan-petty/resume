@@ -2,22 +2,22 @@
 
 ## Purpose
 
-The Markdown page of the resume, which the Pages site shows as its home page and GitHub shows on
-the front page of the repository, so that a reader sees the resume with no click.
+The Markdown page of the resume. The Pages site shows it as its home page, and GitHub shows it on
+the front page of the repository. Thus a reader sees the resume with no click.
 
 ## Requirements
 
 ### Requirement: The README is the resume
 
 The file `README.md` SHALL be the Markdown output that RenderCV writes from `resume.yaml`, and its
-title SHALL hold the word "Resume" and the name of the person.
+level-1 heading SHALL hold the word "Resume" and the name of the person.
 
 #### Scenario: The README is the output of the source
 
 - **WHEN** `make check` runs in a clean checkout
 - **THEN** it exits 0 and `git diff --exit-code -- README.md` reports no difference
 
-#### Scenario: The title names the resume
+#### Scenario: The heading names the resume
 
 - **WHEN** `head -n 1 README.md` runs
 - **THEN** it prints `# Resume of Daniel Petty`
@@ -25,8 +25,8 @@ title SHALL hold the word "Resume" and the name of the person.
 #### Scenario: The site shows the resume first
 
 - **WHEN** `devops docs site build --renderer vue --output <dir>` runs
-- **THEN** `<dir>/index.html` holds the title "Resume of Daniel Petty" and the position of the first
-  entry of the section `experience` of `resume.yaml`
+- **THEN** `<dir>/index.html` holds the level-1 heading "Resume of Daniel Petty" and the position of
+  the first entry of the section `Experience` of `resume.yaml`
 
 ### Requirement: The README links the PDF of the latest release
 

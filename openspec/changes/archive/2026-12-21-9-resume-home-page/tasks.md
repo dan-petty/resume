@@ -2,14 +2,14 @@
 
 ## 1. Write the resume to the README
 
-Kind: documents. Changes: `resume.yaml`, `markdown/Header.j2.md`, `README.md`, `docs/resume.md`, `Makefile`.
+Kind: documents. Changes: `resume.yaml`, `markdown/Header.j2.md`, `README.md`, `CONTRIBUTING.md`, `docs/resume.md`, `Makefile`.
 
 - [x] 1.1 Move the build instructions from `README.md` to `CONTRIBUTING.md`.
   - Verification: `$ grep -c '^# Build and change the resume' CONTRIBUTING.md`
 - [x] 1.2 Set `markdown_path: README.md` in `resume.yaml` and delete `docs/resume.md`.
   - Verification: `$ test ! -e docs/resume.md`
 - [x] 1.3 Add `markdown/Header.j2.md` with the title, the headline and the link to the PDF.
-  - Verification: `$ head -n 1 README.md`
+  - Verification: `$ grep -c '^# Resume of Daniel Petty$' README.md`
 - [x] 1.4 Let `make check` compare `README.md` with the output of `resume.yaml`.
   - Verification: `$ make check`
 
