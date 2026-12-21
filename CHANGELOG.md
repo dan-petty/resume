@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.3.0](https://github.com/dan-petty/resume/compare/v0.2.0...v0.3.0) (2026-12-21)
+
+
+### Features
+
+* show the resume on the home page of the site ([#14](https://github.com/dan-petty/resume/issues/14)) ([77e57a9](https://github.com/dan-petty/resume/commit/77e57a980848f0006fd6ec0c1b8fae4f014f26fa3cca0a92dbceba5a08348288))
+
 ## [0.2.0](https://github.com/dan-petty/resume/compare/v0.1.0...v0.2.0) (2026-12-21)
 
 
