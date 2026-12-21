@@ -4,6 +4,7 @@ _src_path: https://github.com/dan-petty/github-workflows.git
 code_coverage: false
 code_owner: '@dan-petty'
 extra_labels: {}
+pages_workflow: true
 release_flow: true
 release_type: simple
 required_checks: ''
