@@ -1,0 +1,243 @@
+# The resume of Daniel Petty. RenderCV (https://docs.rendercv.com) reads this file and writes the
+# PDF and the Markdown page. Run `make resume` after each change.
+cv:
+  name: Daniel Petty
+  headline: Cloud DevOps
+  location: Salt Lake City, UT
+  email: contact@danielpetty.com
+  social_networks:
+    - network: LinkedIn
+      username: danpetty
+    - network: GitHub
+      username: dan-petty
+  sections:
+    Summary:
+      - Experienced DevOps engineer with a background in cloud architecture, automation, and
+        infrastructure management. Strong track record of implementing successful DevOps
+        practices, improving deployment and automation processes, and implementing infrastructure
+        as code. Skilled at using a range of tools and technologies, including AWS, Terraform,
+        GitLab, and Ansible.
+    Technical proficiencies:
+      - label: Platforms
+        details: AWS, Google Cloud, Linux
+      - label: Networking Tools
+        details: VPC, IP/Routing, DNS, APIs, VPN
+      - label: Equipment
+        details: Servers, Cloud Infrastructure
+      - label: Applications
+        details: Git, Docker, Kubernetes, Jenkins, Ansible, Terraform, Packer, Nagios, Prometheus, Nessus
+      - label: Languages
+        details: Python, JavaScript, Bash/PowerShell Scripting, HashiCorp HCL
+    Experience:
+      - company: Georgia Department of Transportation (Contractor)
+        position: Network Observability Administrator
+        start_date: 2026-07
+        end_date: present
+        highlights:
+          - Developed integrated internal observability tooling and dashboards (Grafana, Prometheus,
+            network cloud APIs).
+          - Added visibility of availability and performance for critical systems at regional levels.
+          - Collaborated in the development of the organizational network alerting policy and event
+            flow.
+      - company: CDSGlobal
+        position: DevOps Engineer
+        location: Remote
+        start_date: 2025-09
+        end_date: 2026-07
+        summary: Cloud infrastructure modernization.
+        highlights:
+          - Updated and standardized Terraform modules and AWS cloud resources in accordance with
+            best practices and PCI standards.
+          - Improved consistency of system management for critical legacy systems using Ansible.
+          - Implemented an AWS WAF resource and configuration management solution.
+          - Collaborated with application development teams to implement resiliency patterns and
+            optimize observability solutions with Sumo Logic and Datadog integrations.
+          - Built Copilot onboarding for Terraform module and infrastructure repositories.
+      - company: Cognizant
+        position: Senior DevOps Consultant
+        location: Remote
+        start_date: 2023-09
+        end_date: 2025-09
+        summary: Helped major clients in the retail and financial sectors implement cloud-native solutions.
+        highlights:
+          - Optimized Kubernetes workloads for a large online retailer based on load test results,
+            improving resilience, resource utilization, and scaling performance, while also
+            reducing infrastructure costs.
+          - Developed an SRE bootstrap project template with Google Kubernetes Engine, Spring Boot,
+            and Pulumi, featuring enhanced observability, performance optimizations, and resiliency
+            best practices.
+          - Collaborated on internal projects leveraging generative AI and large language models,
+            while mentoring and coaching teams on their effective use. Developed features including
+            retrieval-augmented generation, metadata extraction, web research tooling and workflow,
+            and S3 file access.
+          - Implemented event-driven multi-cloud infrastructure management tooling using Python and
+            AWS Lambda for a major financial client.
+      - company: Sony Corporation of America
+        position: Senior Cloud Engineer
+        location: Herndon, VA
+        start_date: 2020-11
+        end_date: 2023-08
+        summary: Worked with the organization to manage and secure cloud infrastructure.
+        highlights:
+          - Implemented GitLab server and runner architecture on EKS using service-linked roles for
+            AWS resource management.
+          - Enhanced infrastructure code pipelines by implementing code quality checks and
+            validations (pre-commit hooks, flake8, tflint, terraform validate, protected Git
+            branches, merge validations).
+          - Developed reusable infrastructure Terraform modules (EKS cluster, Helm-based project,
+            GitLab server, runners, and projects).
+          - Implemented attribute-based access control IAM roles for teams and projects in
+            multi-tenant environments.
+      - company: Contino
+        position: Senior DevOps Consultant
+        location: New York, NY
+        start_date: 2020-01
+        end_date: 2020-10
+        summary: Worked with clients to better implement DevOps practices.
+        highlights:
+          - Assessed the current state of DevOps maturity across teams and individuals within an
+            organization.
+          - Implemented SRE principles to manage infrastructure and application projects in a
+            consistent manner.
+          - Used infrastructure as code and cloud-native development frameworks to create
+            highly available distributed systems.
+      - company: MJ Freeway
+        position: AWS Architect
+        location: Denver, CO
+        start_date: 2018-09
+        end_date: 2019-12
+        summary: Managed AWS infrastructure and improved deployment and automation processes.
+        highlights:
+          - Implemented blue/green deployments and resource autoscaling.
+          - Zero-downtime database migration to Amazon Aurora.
+          - AWS infrastructure development (CloudFormation).
+          - Infrastructure automation (Terraform, Bitbucket Pipelines, AWS Lambda).
+          - System and resource monitoring (Splunk, CloudWatch, Bugsnag, New Relic).
+      - company: AppliedTrust
+        position: Senior Engineer
+        location: Boulder, CO
+        date: Aug 2015 – May 2016, Aug 2017 – Dec 2017
+        summary: Deployed and maintained IT infrastructure using DevOps practices to improve security
+          and management.
+        highlights:
+          - Infrastructure automation (Terraform, Ansible, Docker, Git, Jenkins).
+          - AWS resource planning and management.
+          - System and network resource monitoring (Nagios/Icinga, Prometheus, CloudWatch).
+          - Backup operations including scheduling, reporting, and tape library management (Bacula).
+          - Firewall configuration review and hardening (Cisco, Juniper, SolarWinds, Nessus).
+          - VPN account access provisioning (OpenLDAP, OpenVPN).
+      - company: Hawaiian Airlines
+        position: AWS DevOps Engineer
+        location: Denver, CO
+        start_date: 2016-06
+        end_date: 2016-10
+        summary: Supported cloud web infrastructure development.
+        highlights:
+          - Amazon Web Services (CloudFormation, API Gateway, AWS PowerShell).
+          - Continuous integration and continuous deployment (Visual Studio Team Services, Octopus
+            Deploy).
+          - Cloud server image build and deployment (Packer, PowerShell).
+          - Cloud provider migration and troubleshooting.
+          - PCI-compliant infrastructure.
+      - company: Global Capacity
+        position: Customer Resolution Team – DevOps
+        location: Glendale, CO
+        start_date: 2015-04
+        end_date: 2015-08
+        summary: Developed and deployed automation, management, and monitoring systems for wide area
+          network support and repair.
+        highlights:
+          - Implemented proactive network monitoring and device management systems (OpenNMS,
+            CasperJS, Metasploit).
+          - Developed cross-platform GUIs for command-line tools (Electron, Node.js, Express,
+            Angular, MongoDB).
+          - Deployed version-control systems for code, knowledge, and configuration management (Git,
+            MediaWiki).
+          - Improved robustness of critical systems (VirtualBox, rsync, Git, Docker).
+    Earlier experience:
+      - company: Global Capacity
+        position: WAN Networking Support Technician
+        location: Glendale, CO
+        start_date: 2014-08
+        end_date: 2015-04
+        summary: Managed national technical support requests for business telecommunications
+          services. January 2015 Employee of the Month for developing a solution to challenges in
+          troubleshooting workflow.
+      - company: US Army
+        position: IT and Communications Roles
+        start_date: 2003-03
+        end_date: 2010-10
+        highlights:
+          - "Psychological Operations IT Lead, US Army Special Operations Command (2006 – 2010):
+            assistant leader of a team of civilian and military personnel that enabled
+            mass-communication systems spanning radio, digital audio, and print. Administered
+            switches, routers, QoS, firewalls, and portable AM/FM broadcasting stations."
+          - "Special Projects Technology Lead, Southern European Task Force (2005 – 2006): provided
+            web-based and network solutions, Linux server administration, and project leadership
+            over systems migration, configuration, and upgrades."
+          - "Media Delivery and IT Technician, Headquarters US Army Europe (2003 – 2005): produced and
+            delivered digital audio/video content, provided hands-on IT support, and trained
+            personnel on networking and security protocols."
+    Education:
+      - bullet: Associate of General Studies – Central Texas College
+    Certifications:
+      - bullet: AWS Certified DevOps Engineer – Professional (through Jun 2027)
+      - bullet: AWS Certified Developer – Associate (through Jun 2027)
+      - bullet: AWS Certified SysOps Administrator – Associate (through Jun 2027)
+    Earlier certifications:
+      - Certified Kubernetes Administrator; AWS Certified Security – Specialty (2022 – 2025); AWS
+        Certified Solutions Architect – Professional (2018 – 2024) and Associate (2016 – 2024); Google
+        Cloud Certified – Professional Cloud Architect (2020 – 2022) and Professional Cloud
+        Developer (2020 – 2022); Cisco Certified Network Associate (2014 – 2017).
+design:
+  theme: classic
+  page:
+    size: us-letter
+    top_margin: 0.55in
+    bottom_margin: 0.55in
+    left_margin: 0.6in
+    right_margin: 0.6in
+    show_top_note: false
+  # The colors are the light values of the devops-cli design tokens (docs/DESIGN.md of
+  # dan-petty/devops-cli): color.fg, color.accent and color.fg-muted.
+  colors:
+    body: rgb(28, 28, 26)
+    name: rgb(11, 110, 138)
+    headline: rgb(11, 110, 138)
+    connections: rgb(11, 110, 138)
+    section_titles: rgb(11, 110, 138)
+    links: rgb(11, 110, 138)
+    footer: rgb(95, 95, 89)
+    top_note: rgb(95, 95, 89)
+  typography:
+    alignment: left
+    font_size:
+      body: 9pt
+      name: 24pt
+    font_family:
+      body: Source Sans 3
+      name: Source Sans 3
+      headline: Source Sans 3
+      connections: Source Sans 3
+      section_titles: Source Sans 3
+  header:
+    space_below_name: 0.35cm
+    space_below_headline: 0.35cm
+    space_below_connections: 0.35cm
+  section_titles:
+    space_above: 0.35cm
+    space_below: 0.2cm
+  sections:
+    show_time_spans_in: []
+    space_between_regular_entries: 0.9em
+  entries:
+    date_and_location_width: 3.3cm
+settings:
+  render_command:
+    output_folder: build
+    pdf_path: OUTPUT_FOLDER/daniel-petty-resume.pdf
+    typst_path: OUTPUT_FOLDER/daniel-petty-resume.typ
+    markdown_path: docs/resume.md
+    dont_generate_html: true
+    dont_generate_png: true
+  pdf_title: Daniel Petty - Resume
