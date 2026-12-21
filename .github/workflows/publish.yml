@@ -1,0 +1,67 @@
+name: Publish
+
+# The publication of one release. release.yml, which the repository template renders, calls this
+# workflow in the run that creates a release. It gives the tag of the release and the commit that
+# the tag names, and it passes no secret: the job uses the job token.
+# release-please creates the release as a draft (release-please-config.json), because the
+# repository has immutable releases and a published release takes no more files. The job builds
+# the PDF from the commit of the tag, attaches it to the draft and then publishes the release, so
+# each published release holds its PDF.
+# The job runs in the devtools image, which holds RenderCV and its fonts. Renovate updates the tag
+# and the digest of the image. The Typst compiler downloads the package fontawesome from
+# packages.typst.org at the render (dan-petty/devtools#491).
+on:
+  workflow_call:
+    inputs:
+      tag-name:
+        description: The release tag that release-please created, such as v1.2.3.
+        required: true
+        type: string
+      sha:
+        description: The commit that the release tags. It can be older than the commit of the run.
+        required: true
+        type: string
+
+permissions: {}
+
+jobs:
+  pdf:
+    name: PDF
+    runs-on: ubuntu-26.04
+    timeout-minutes: 10
+    container:
+      image: ghcr.io/dan-petty/devtools:1.17.0@sha256:98df67655b14bad552737303b093bba1614eb0aed12110262d454b5387a14636
+    permissions:
+      contents: write # Attach the PDF to the release, and publish it.
+
+    steps:
+      - name: Check out the commit of the tag
+        id: checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ inputs.sha }}
+          persist-credentials: false
+
+      - name: Build the PDF
+        id: build
+        timeout-minutes: 5
+        run: make resume
+
+      # A second run for the same tag finds a published release, which takes no file, so it stops
+      # with no error and changes nothing.
+      - name: Attach the PDF and publish the release
+        id: upload
+        timeout-minutes: 5
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ inputs.tag-name }}
+        run: |
+          set -euo pipefail
+          draft="$(gh release view "$TAG" --repo "$GITHUB_REPOSITORY" --json isDraft --jq .isDraft)"
+          if [ "$draft" != "true" ]; then
+            echo "::notice::The release $TAG is published already: no file attached."
+            exit 0
+          fi
+          gh release upload --clobber --repo "$GITHUB_REPOSITORY" "$TAG" build/daniel-petty-resume.pdf
+          gh release edit --repo "$GITHUB_REPOSITORY" "$TAG" --draft=false
