@@ -2,28 +2,12 @@
 
 - Email: [contact@danielpetty.com](mailto:contact@danielpetty.com)
 - Location: Salt Lake City, UT
+- LinkedIn: [danpetty](https://linkedin.com/in/danpetty)
 - GitHub: [dan-petty](https://github.com/dan-petty)
 
 
 # Summary
 Experienced DevOps engineer with a background in cloud architecture, automation, and infrastructure management. Strong track record of implementing successful DevOps practices, improving deployment and automation processes, and implementing infrastructure as code. Skilled at using a range of tools and technologies, including AWS, Terraform, GitLab, and Ansible.
-
-# Highlights of expertise
-- Cloud Architecture
-
-- Platform Management
-
-- Security
-
-- Systems Integration
-
-- Capacity Planning
-
-- Technical Training
-
-- Configuration & Maintenance
-
-- Network Design & Implementation
 
 # Technical proficiencies
 **Platforms:** AWS, Google Cloud, Linux
@@ -37,15 +21,23 @@ Experienced DevOps engineer with a background in cloud architecture, automation,
 **Languages:** Python, JavaScript, Bash/PowerShell Scripting, HashiCorp HCL
 
 # Experience
+## **Georgia Department of Transportation (Contractor)**, Network Observability Administrator
+
+July 2026 – present
+
+- Developed integrated internal observability tooling and dashboards (Grafana, Prometheus, network cloud APIs).
+
+- Added visibility of availability and performance for critical systems at regional levels.
+
+- Collaborated in the development of the organizational network alerting policy and event flow.
+
+
+
 ## **CDSGlobal**, DevOps Engineer
 
 Remote
 
-Sept 2025 – present
-
-
-
-1 year 4 months
+Sept 2025 – July 2026
 
 Cloud infrastructure modernization.
 
@@ -57,6 +49,8 @@ Cloud infrastructure modernization.
 
 - Collaborated with application development teams to implement resiliency patterns and optimize observability solutions with Sumo Logic and Datadog integrations.
 
+- Built Copilot onboarding for Terraform module and infrastructure repositories.
+
 
 
 ## **Cognizant**, Senior DevOps Consultant
@@ -64,10 +58,6 @@ Cloud infrastructure modernization.
 Remote
 
 Sept 2023 – Sept 2025
-
-
-
-2 years 1 month
 
 Helped major clients in the retail and financial sectors implement cloud-native solutions.
 
@@ -87,10 +77,6 @@ Herndon, VA
 
 Nov 2020 – Aug 2023
 
-
-
-2 years 10 months
-
 Worked with the organization to manage and secure cloud infrastructure.
 
 - Implemented GitLab server and runner architecture on EKS using service-linked roles for AWS resource management.
@@ -109,10 +95,6 @@ New York, NY
 
 Jan 2020 – Oct 2020
 
-
-
-10 months
-
 Worked with clients to better implement DevOps practices.
 
 - Assessed the current state of DevOps maturity across teams and individuals within an organization.
@@ -128,10 +110,6 @@ Worked with clients to better implement DevOps practices.
 Denver, CO
 
 Sept 2018 – Dec 2019
-
-
-
-1 year 4 months
 
 Managed AWS infrastructure and improved deployment and automation processes.
 
@@ -175,10 +153,6 @@ Denver, CO
 
 June 2016 – Oct 2016
 
-
-
-5 months
-
 Supported cloud web infrastructure development.
 
 - Amazon Web Services (CloudFormation, API Gateway, AWS PowerShell).
@@ -199,10 +173,6 @@ Glendale, CO
 
 Apr 2015 – Aug 2015
 
-
-
-5 months
-
 Developed and deployed automation, management, and monitoring systems for wide area network support and repair.
 
 - Implemented proactive network monitoring and device management systems (OpenNMS, CasperJS, Metasploit).
@@ -215,85 +185,26 @@ Developed and deployed automation, management, and monitoring systems for wide a
 
 
 
+# Earlier experience
 ## **Global Capacity**, WAN Networking Support Technician
 
 Glendale, CO
 
 Aug 2014 – Apr 2015
 
-
-
-9 months
-
-Managed national technical support requests for business telecommunications services.
-
-- January 2015 Employee of the Month for developing a solution to challenges in troubleshooting workflow.
-
-- Reconfigured remote modems, routers, and networking devices.
-
-- Performed troubleshooting, provisioning, and installation support on T1, Ethernet over Copper, and DSL circuits.
-
-- Conducted COOP testing and troubleshooting with telcos, field service technicians, networking partners, and end users.
+Managed national technical support requests for business telecommunications services. January 2015 Employee of the Month for developing a solution to challenges in troubleshooting workflow.
 
 
 
-## **US Army Special Operations Command**, Psychological Operations – IT Lead
+## **US Army**, IT and Communications Roles
 
-Ft. Bragg, NC
+Mar 2003 – Oct 2010
 
-Feb 2006 – Oct 2010
+- Psychological Operations IT Lead, US Army Special Operations Command (2006 – 2010): assistant leader of a team of civilian and military personnel that enabled mass-communication systems spanning radio, digital audio, and print. Administered switches, routers, QoS, firewalls, and portable AM/FM broadcasting stations.
 
+- Special Projects Technology Lead, Southern European Task Force (2005 – 2006): provided web-based and network solutions, Linux server administration, and project leadership over systems migration, configuration, and upgrades.
 
-
-4 years 9 months
-
-Assistant leader of a team of civilian and military personnel that enabled mass-communication systems spanning radio, digital audio, and print. Mentored military personnel; provided technical guidance and training regarding network administration and security.
-
-- Installed, configured, and administered IT infrastructures – switches, routers, QoS, and firewalls, as well as RIAB (Radio In A Box) portable AM/FM broadcasting stations.
-
-- Organized, trained, advised, and supervised in the installation and operation of communications equipment.
-
-- Coordinated public-facing communications functions for special operations.
-
-
-
-## **Southern European Task Force, US Army**, General Staff – Special Projects Technology Lead
-
-Bagram, Afghanistan
-
-Feb 2005 – Jan 2006
-
-
-
-1 year
-
-Provided web-based and network solutions along with strategic planning and project leadership over systems migration, configuration, administration, upgrades, and troubleshooting initiatives.
-
-- Stabilized, expanded, and protected client network and PC environment.
-
-- Provided first-level technical support and troubleshooting on IT networks.
-
-- Linux server administration and web development (LAMP).
-
-- Administration of security essentials.
-
-
-
-## **Headquarters US Army Europe**, Media Delivery / IT Technician
-
-Heidelberg, Germany
-
-Mar 2003 – Jan 2005
-
-
-
-1 year 11 months
-
-Produced and delivered digital audio/video content, provided hands-on IT support, and participated in military tactical training exercises and projects. Served as technical resource; educated personnel at all levels regarding networking and security protocols.
-
-- Installation of computer and network components.
-
-- Digital media creation and distribution.
+- Media Delivery and IT Technician, Headquarters US Army Europe (2003 – 2005): produced and delivered digital audio/video content, provided hands-on IT support, and trained personnel on networking and security protocols.
 
 
 
@@ -301,22 +212,11 @@ Produced and delivered digital audio/video content, provided hands-on IT support
 - Associate of General Studies – Central Texas College
 
 # Certifications
-- Certified Kubernetes Administrator
+- AWS Certified DevOps Engineer – Professional (through Jun 2027)
 
-- AWS Certified DevOps Engineer – Professional
+- AWS Certified Developer – Associate (through Jun 2027)
 
-- AWS Certified Developer – Associate
+- AWS Certified SysOps Administrator – Associate (through Jun 2027)
 
-- AWS Certified SysOps Administrator – Associate
-
-- AWS Certified Security – Specialty (Dec 2022 – Dec 2025)
-
-- AWS Certified Solutions Architect – Professional (Jun 2018 – Jun 2024)
-
-- AWS Certified Solutions Architect – Associate (Jun 2016 – Jun 2024)
-
-- Google Cloud Certified – Professional Cloud Architect (Feb 2020 – Feb 2022)
-
-- Google Cloud Certified – Professional Cloud Developer (Mar 2020 – Mar 2022)
-
-- Cisco Certified Network Associate (Jun 2014 – Jun 2017)
+# Earlier certifications
+Certified Kubernetes Administrator; AWS Certified Security – Specialty (2022 – 2025); AWS Certified Solutions Architect – Professional (2018 – 2024) and Associate (2016 – 2024); Google Cloud Certified – Professional Cloud Architect (2020 – 2022) and Professional Cloud Developer (2020 – 2022); Cisco Certified Network Associate (2014 – 2017).
