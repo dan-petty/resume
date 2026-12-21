@@ -47,8 +47,9 @@ jobs:
         timeout-minutes: 5
         run: make resume
 
-      # A second run for the same tag finds a published release, which takes no file, so it stops
-      # with no error and changes nothing.
+      # A second run for the same tag finds a published release, which takes no file. When that
+      # release holds the PDF, the step stops with no error and changes nothing. A published release
+      # with no PDF, or a release that the step cannot read, fails the step.
       - name: Attach the PDF and publish the release
         id: upload
         timeout-minutes: 5
@@ -58,10 +59,15 @@ jobs:
           TAG: ${{ inputs.tag-name }}
         run: |
           set -euo pipefail
-          draft="$(gh release view "$TAG" --repo "$GITHUB_REPOSITORY" --json isDraft --jq .isDraft)"
-          if [ "$draft" != "true" ]; then
+          state="$(gh release view "$TAG" --repo "$GITHUB_REPOSITORY" --json isDraft,assets \
+            --jq '[.isDraft, any(.assets[]; .name == "daniel-petty-resume.pdf")] | @tsv')"
+          read -r draft has_pdf <<< "$state"
+          if [ "$draft" = "true" ]; then
+            gh release upload --clobber --repo "$GITHUB_REPOSITORY" "$TAG" build/daniel-petty-resume.pdf
+            gh release edit --repo "$GITHUB_REPOSITORY" "$TAG" --draft=false
+          elif [ "$draft" = "false" ] && [ "$has_pdf" = "true" ]; then
             echo "::notice::The release $TAG is published already: no file attached."
-            exit 0
+          else
+            echo "::error::The release $TAG is published with no PDF, or its state is not known."
+            exit 1
           fi
-          gh release upload --clobber --repo "$GITHUB_REPOSITORY" "$TAG" build/daniel-petty-resume.pdf
-          gh release edit --repo "$GITHUB_REPOSITORY" "$TAG" --draft=false

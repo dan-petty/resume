@@ -25,9 +25,17 @@ of the release tag, attach it to the draft release and then publish the release.
 
 ### Requirement: A published release stays unchanged
 
-The workflow SHALL attach no file to a release that is published already, and SHALL exit 0 for it.
+The workflow SHALL attach no file to a release that is published already. For such a release it
+SHALL pass when the release holds `daniel-petty-resume.pdf`, and SHALL fail when the release holds
+no such file.
 
-#### Scenario: A second run for a published tag
+#### Scenario: A second run for a published tag with the PDF
 
-- **WHEN** the job `PDF` runs for a tag whose release is published
-- **THEN** the log holds the notice "is published already: no file attached" and the job passes
+- **WHEN** the step `upload` runs for a tag whose release is published and holds the PDF
+- **THEN** the log holds the notice "is published already: no file attached", the step calls no
+  upload and exits 0
+
+#### Scenario: A published release with no PDF
+
+- **WHEN** the step `upload` runs for a tag whose release is published and holds no PDF
+- **THEN** the step calls no upload and exits 1

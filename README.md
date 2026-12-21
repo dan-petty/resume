@@ -37,7 +37,7 @@ make check    # fail when docs/resume.md is not the output of resume.yaml
 Each version of the resume is a release with a tag and a PDF.
 
 1. After a merge to `main` with a `feat` or `fix` change, release-please opens a release pull request. It holds the next version and the change log.
-2. GitHub merges that pull request when its checks pass (auto-merge). The label `hold-release` on the pull request holds the release. The merge creates a draft release with its tag.
+2. GitHub merges that pull request when its checks pass (auto-merge), with no step of a person. The merge creates a draft release with its tag.
 3. The job `PDF` of `.github/workflows/publish.yml` builds `daniel-petty-resume.pdf` from the commit of the tag, attaches it to the draft and publishes the release.
 
 A published release takes no more files, so the release stays a draft until the PDF is attached.

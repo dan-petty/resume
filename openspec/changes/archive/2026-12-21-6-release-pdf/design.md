@@ -2,7 +2,7 @@
 
 One job does the build, the upload and the publication, in this order, so a published release always holds its PDF. The job checks out the input `sha`, because the commit of the tag can be older than the commit of the run. The image is fixed with its tag and digest, as each shared workflow of dan-petty/github-workflows fixes it, and Renovate updates both.
 
-A second run for the same tag finds a published release. The step then stops with a notice and exit 0, because the release takes no file.
+A second run for the same tag finds a published release, which takes no file. When that release holds the PDF, the step stops with a notice and exit 0. When it holds no PDF, or the step cannot read the release, the step fails, so a release with no PDF never gives a passed job.
 
 ## Rejected alternatives
 
