@@ -35,7 +35,7 @@ make check    # fail when README.md is not the output of resume.yaml
 2. Run `make resume` and read the PDF.
 3. Commit `resume.yaml` and `README.md` together.
 
-After the merge to `main`, the workflow `Pages` publishes `README.md` as the home page of the site.
+After the merge to `main`, the workflow `Pages` publishes `README.md` as the home page of the site. The site is that one page: the key `docs.unpublished` of `.devops/project.toml` keeps `AGENTS.md`, `CHANGELOG.md` and this file out of it.
 
 ## Release
 
