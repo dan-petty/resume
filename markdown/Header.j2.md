@@ -1,0 +1,29 @@
+{# The head of README.md. RenderCV reads this file in place of its own Header.j2.md, because the
+   folder markdown/ is next to resume.yaml. It differs from the template of RenderCV in 3 places:
+   the title, the headline and the link to the PDF of the latest release. #}
+{% if cv.name %}
+# Resume of {{ cv.name }}
+{% endif %}
+
+{% if cv.headline %}
+{{ cv.headline }}
+
+{% endif %}
+{% if cv.phone %}
+- Phone: {{cv.phone|replace("tel:", "")|replace("-"," ")}}
+{% endif %}
+{% if cv.email %}
+- Email: [{{cv.email}}](mailto:{{cv.email}})
+{% endif %}
+{% if cv.location %}
+- Location: {{cv.location}}
+{% endif %}
+{% if cv.website %}
+- Website: [{{cv.website|replace("https://","")|replace("/","")}}]({{cv.website}})
+{% endif %}
+{% if cv.social_networks %}
+    {% for network in cv.social_networks %}
+- {{network.network}}: [{{network.username}}]({{network.url}})
+    {% endfor %}
+{% endif %}
+- PDF: [daniel-petty-resume.pdf](https://github.com/dan-petty/resume/releases/latest/download/daniel-petty-resume.pdf) of the latest release

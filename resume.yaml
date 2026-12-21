@@ -237,7 +237,7 @@ settings:
     output_folder: build
     pdf_path: OUTPUT_FOLDER/daniel-petty-resume.pdf
     typst_path: OUTPUT_FOLDER/daniel-petty-resume.typ
-    markdown_path: docs/resume.md
+    markdown_path: README.md
     dont_generate_html: true
     dont_generate_png: true
   pdf_title: Daniel Petty - Resume

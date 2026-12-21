@@ -6,10 +6,10 @@ RENDERCV := $(if $(shell command -v rendercv 2>/dev/null),rendercv,uvx --from 'r
 
 .PHONY: resume check
 
-# Write build/daniel-petty-resume.pdf and docs/resume.md.
+# Write build/daniel-petty-resume.pdf and README.md.
 resume:
 	$(RENDERCV) render resume.yaml
 
-# Fail when docs/resume.md is not the output of resume.yaml.
+# Fail when README.md is not the output of resume.yaml.
 check: resume
-	git diff --exit-code -- docs/resume.md
+	git diff --exit-code -- README.md
