@@ -6,6 +6,8 @@ code_owner: '@dan-petty'
 extra_labels: {}
 pages_workflow: true
 release_flow: true
+release_publish_permissions:
+    contents: write
 release_type: simple
 required_checks: ''
 scope_descriptions: {}

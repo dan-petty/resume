@@ -33,15 +33,38 @@ jobs:
     secrets:
       RELEASE_APP_PRIVATE_KEY: ${{ secrets.RELEASE_APP_PRIVATE_KEY }}
 
+  # The publish workflow of the repository, .github/workflows/publish.yml, which the template does
+  # not render. The job runs only in a run that creates a release, also when the release job fails
+  # after it creates the release (!cancelled()): a later run finds no new release. It gives the
+  # workflow the tag of the release and its commit, which can be older than the commit of the run.
+  # It passes no secret. Change the permissions with
+  # `copier update --data release_publish_permissions=<mapping>`, not here. The call uses the form
+  # `$/` of a workflow of the same repository, as zizmor asks (rule self-repository).
+  publish:
+    name: Publish
+    needs: release
+    if: ${{ !cancelled() && needs.release.outputs.release_created == 'true' }}
+    uses: $/.github/workflows/publish.yml
+    permissions:
+      contents: write
+    with:
+      tag-name: ${{ needs.release.outputs.tag_name }}
+      sha: ${{ needs.release.outputs.sha }}
+
   # The draft repository advisories that the release makes due. The reusable workflow publishes them
   # with a token of the release App, which needs the permission "Repository security advisories: Read
   # and write". The job runs only in a run that created a release, also when the release job fails
   # after it creates the release (!cancelled()). It gets contents: read, which the job token of the
   # reusable workflow needs to list the tags.
+  # It also needs the job publish and runs only when that job succeeded, because a release can stay a
+  # draft until the publish workflow publishes it, and an advisory must not become public before its
+  # release.
   advisories:
     name: Advisories
-    needs: release
-    if: ${{ !cancelled() && needs.release.outputs.release_created == 'true' }}
+    needs:
+      - release
+      - publish
+    if: ${{ !cancelled() && needs.release.outputs.release_created == 'true' && needs.publish.result == 'success' }}
     # The pin of a long tag can be longer than 120 characters.
     # yamllint disable-line rule:line-length
     uses: dan-petty/github-workflows/.github/workflows/advisories.yml@7ba15e25e5f779a45d2732a3dcf16d1cf11543d0 # v0.22.14
