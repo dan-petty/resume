@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.5.0](https://github.com/dan-petty/resume/compare/v0.4.0...v0.5.0) (2026-12-22)
+
+
+### Features
+
+* **page:** put the name and the headline in one heading ([#23](https://github.com/dan-petty/resume/issues/23)) ([d865c10](https://github.com/dan-petty/resume/commit/d865c1015fecca14185bbb2ff533ecb49542c2786c213db832f83017daeeadf9)), refs [#22](https://github.com/dan-petty/resume/issues/22)
+
 ## [0.4.0](https://github.com/dan-petty/resume/compare/v0.3.0...v0.4.0) (2026-12-21)
 
 
