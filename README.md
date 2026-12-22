@@ -1,6 +1,4 @@
-# Resume of Daniel Petty
-
-Cloud DevOps
+# Dan Petty - Cloud DevOps
 
 - Email: [contact@danielpetty.com](mailto:contact@danielpetty.com)
 - Location: Salt Lake City, UT

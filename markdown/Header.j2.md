@@ -1,14 +1,10 @@
 {# The head of README.md. RenderCV reads this file in place of its own Header.j2.md, because the
-   folder markdown/ is next to resume.yaml. It differs from the template of RenderCV in 3 places:
-   the title, the headline and the link to the PDF of the latest release. #}
-{% if cv.name %}
-# Resume of {{ cv.name }}
-{% endif %}
+   folder markdown/ is next to resume.yaml. It differs from the template of RenderCV in 2 places:
+   the title and the link to the PDF of the latest release. The title is one line: the short name
+   of the owner, then the headline. The PDF keeps the full name of resume.yaml. #}
+# Dan Petty{% if cv.headline %} - {{ cv.headline }}{% endif %}
 
-{% if cv.headline %}
-{{ cv.headline }}
 
-{% endif %}
 {% if cv.phone %}
 - Phone: {{cv.phone|replace("tel:", "")|replace("-"," ")}}
 {% endif %}
