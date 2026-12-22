@@ -28,6 +28,11 @@ before it, the script SHALL open one issue with the title "Sync LinkedIn and Dic
 - **WHEN** the same command runs with `TAG=v0.1.0` and the commit of `v0.1.0`
 - **THEN** it exits 0 and prints a notice that no release is before `v0.1.0`
 
+#### Scenario: The clone cannot answer
+
+- **WHEN** the script runs with a `SHA` that the clone does not hold, or in a shallow clone
+- **THEN** it exits 1 with an error and opens no issue
+
 ### Requirement: A second run opens no second issue
 
 The script SHALL open no issue when an issue with the same title exists, open or closed.

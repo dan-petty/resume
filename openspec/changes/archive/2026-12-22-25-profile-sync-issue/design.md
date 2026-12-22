@@ -2,7 +2,7 @@
 
 The issue is the sync sheet. It holds the changed text and the checklist, so the repository has no second generated page. The script compares `README.md`, not `resume.yaml`: `README.md` is the plain text that a reader sees, and it also changes when a template of `markdown/` changes.
 
-The script finds the release before with `git describe` on the parent of the release commit. It does not read the tag of the new release, because a draft release has no tag in git yet.
+The script finds the release before with `git describe` on the parent of the release commit. The release commit has its own tag (release-please creates the tag with the draft release), so `git describe` on the release commit gives that tag and not the release before. A commit that the clone does not hold, and a shallow clone, stop the script with an error: they must not look like a first release.
 
 ## Rejected alternatives
 

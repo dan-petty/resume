@@ -60,6 +60,8 @@ After the job `PDF`, the job `Profile sync issue` of `.github/workflows/publish.
 
 A release that does not change `README.md` opens no issue, and a second run for the same tag opens no second issue. Close the issue when both profiles agree with the release.
 
+A failure of the job fails the run of the workflow `Release`. A second run of the failed job is safe, because it opens no second issue.
+
 To read the issue text of a release with no write to GitHub, run the script with `DRY_RUN=1`:
 
 ```bash

@@ -19,11 +19,22 @@ pdf="daniel-petty-resume.pdf"
 # GitHub refuses an issue body of more than 65536 characters. The limit leaves room for the rest.
 max_diff_bytes=50000
 
-previous="$(git describe --tags --abbrev=0 --match 'v*' "${sha}^" 2>/dev/null || true)"
-if [ -z "$previous" ]; then
+# A wrong commit or a clone with no history must not look like "no release before".
+if ! git rev-parse --verify --quiet "${sha}^{commit}" > /dev/null; then
+  echo "::error::The clone does not hold the commit ${sha}."
+  exit 1
+fi
+if [ "$(git rev-parse --is-shallow-repository)" = "true" ]; then
+  echo "::error::The clone is shallow, so the tags of the releases before can be absent. Fetch all history."
+  exit 1
+fi
+# The release commit has its own tag, so the release before is the newest tag of its parent.
+if ! git rev-parse --verify --quiet "${sha}^" > /dev/null \
+  || [ -z "$(git tag --list 'v*' --merged "${sha}^")" ]; then
   echo "::notice::No release is before ${tag}: no profile sync issue."
   exit 0
 fi
+previous="$(git describe --tags --abbrev=0 --match 'v*' "${sha}^")"
 if git diff --quiet "$previous" "$sha" -- README.md; then
   echo "::notice::README.md is equal in ${previous} and ${tag}: no profile sync issue."
   exit 0
@@ -33,8 +44,8 @@ title="Sync LinkedIn and Dice to ${tag}"
 body="$(mktemp)"
 trap 'rm -f "$body"' EXIT
 
-# The lines of the difference, with no file header.
-diff_text="$(git diff --unified=1 "$previous" "$sha" -- README.md | tail -n +5)"
+# The lines of the difference from the first hunk on, with no file header.
+diff_text="$(git diff --unified=1 "$previous" "$sha" -- README.md | sed -n '/^@@/,$p')"
 cut_note=""
 if [ "${#diff_text}" -gt "$max_diff_bytes" ]; then
   diff_text="${diff_text:0:$max_diff_bytes}"
@@ -70,9 +81,9 @@ ${cut_note}
 | Technical proficiencies | Skills |
 | Experience, Earlier experience | Experience, one position for each entry |
 | Education | Education |
-| Certifications | Licenses & certifications |
+| Certifications, Earlier certifications | Licenses & certifications |
 
-Dice fills its profile from the resume that you upload. Correct by hand each field that still holds old text.
+At an upload of a resume, Dice offers to read the skills from it. Correct each other field of the Dice profile by hand.
 
 ## LinkedIn
 
@@ -81,7 +92,7 @@ Dice fills its profile from the resume that you upload. Correct by hand each fie
 
 ## Dice
 
-- [ ] Upload the PDF of this release as the resume. The upload also renews the date that recruiters filter on.
+- [ ] Upload the PDF of this release as the resume. Recruiters can filter on "Resume Last Updated".
 - [ ] Correct each profile field that holds changed text.
 TAIL
 } > "$body"
@@ -93,9 +104,9 @@ if [ "${DRY_RUN:-0}" = "1" ]; then
 fi
 
 # A second run for the same tag opens no second issue.
-found="$(gh issue list --repo "$repo" --state all --search "\"${title}\" in:title" --json title \
-  --jq "map(select(.title == \"${title}\")) | length")"
-if [ "$found" != "0" ]; then
+titles="$(gh issue list --repo "$repo" --state all --search "\"${title}\" in:title" \
+  --json title --jq '.[].title')"
+if printf '%s\n' "$titles" | grep -Fxq -- "$title"; then
   echo "::notice::The issue \"${title}\" is there already: no second issue."
   exit 0
 fi
