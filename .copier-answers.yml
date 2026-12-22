@@ -8,6 +8,7 @@ pages_workflow: true
 release_flow: true
 release_publish_permissions:
     contents: write
+    issues: write
 release_type: simple
 required_checks: ''
 scope_descriptions: {}

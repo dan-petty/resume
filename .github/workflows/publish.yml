@@ -10,6 +10,9 @@ name: Publish
 # The job runs in the devtools image, which holds RenderCV and its fonts. Renovate updates the tag
 # and the digest of the image. The Typst compiler downloads the package fontawesome from
 # packages.typst.org at the render (dan-petty/devtools#491).
+# After the PDF job, the job `profile-sync` opens the issue "Sync LinkedIn and Dice to <tag>" when
+# the release changes README.md. LinkedIn and Dice give no API that writes a profile, so that sync
+# is a task of the owner (CONTRIBUTING.md, "Sync the profiles").
 on:
   workflow_call:
     inputs:
@@ -71,3 +74,32 @@ jobs:
             echo "::error::The release $TAG is published with no PDF, or its state is not known."
             exit 1
           fi
+
+  profile-sync:
+    name: Profile sync issue
+    needs: pdf
+    runs-on: ubuntu-26.04
+    timeout-minutes: 5
+    permissions:
+      contents: read # Read the tags and README.md.
+      issues: write # Open the issue.
+
+    steps:
+      # The script reads the tag of the release before, so the clone holds all tags.
+      - name: Check out the commit of the tag with all tags
+        id: checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ inputs.sha }}
+          fetch-depth: 0
+          persist-credentials: false
+
+      - name: Open the issue when the text of the resume changed
+        id: issue
+        timeout-minutes: 2
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ inputs.tag-name }}
+          SHA: ${{ inputs.sha }}
+        run: .github/scripts/profile-sync-issue.sh

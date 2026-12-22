@@ -47,6 +47,7 @@ jobs:
     uses: $/.github/workflows/publish.yml
     permissions:
       contents: write
+      issues: write
     with:
       tag-name: ${{ needs.release.outputs.tag_name }}
       sha: ${{ needs.release.outputs.sha }}
