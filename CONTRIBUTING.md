@@ -17,6 +17,7 @@ Read the resume:
 | `build/` | The PDF and the Typst source that RenderCV writes. Git does not hold this folder. |
 | `Makefile` | The build commands and the RenderCV version. |
 | `.github/workflows/publish.yml` | The job that builds the PDF of a release and attaches it. |
+| `.github/scripts/profile-sync-issue.sh` | The script that opens the issue "Sync LinkedIn and Dice to <tag>" for a release that changes the text of the resume. |
 
 RenderCV reads a template from a folder `markdown/` next to `resume.yaml` before its own template of the same name. Thus `markdown/Header.j2.md` replaces only the head of the page, and the sections come from the templates of RenderCV.
 
@@ -46,6 +47,26 @@ Each version of the resume is a release with a tag and a PDF.
 3. The job `PDF` of `.github/workflows/publish.yml` builds `daniel-petty-resume.pdf` from the commit of the tag, attaches it to the draft and publishes the release.
 
 A published release takes no more files, so the release stays a draft until the PDF is attached.
+
+## Sync the profiles
+
+The LinkedIn profile and the Dice profile hold text of the resume, and they do not follow a release by themselves. LinkedIn gives its [Profile Edit API](https://learn.microsoft.com/en-us/linkedin/shared/integrations/people/profile-edit-api) only to approved partners, and Dice has no public API for a candidate profile. So the owner changes both profiles by hand.
+
+After the job `PDF`, the job `Profile sync issue` of `.github/workflows/publish.yml` compares `README.md` of the release with `README.md` of the release before it. When they differ, it opens the issue "Sync LinkedIn and Dice to <tag>" with the owner as assignee:
+
+- The issue shows the changed text as a diff, and the LinkedIn field that each part of the resume feeds.
+- It has a checklist for each site and the link to the PDF of the release.
+- It has the label `owner/human`, so no roadmap job takes it.
+
+A release that does not change `README.md` opens no issue, and a second run for the same tag opens no second issue. Close the issue when both profiles agree with the release.
+
+A failure of the job fails the run of the workflow `Release`. A second run of the failed job is safe, because it opens no second issue.
+
+To read the issue text of a release with no write to GitHub, run the script with `DRY_RUN=1`:
+
+```bash
+DRY_RUN=1 GITHUB_REPOSITORY=dan-petty/resume TAG=v0.5.0 SHA="$(git rev-parse v0.5.0)" .github/scripts/profile-sync-issue.sh
+```
 
 ## Design
 
