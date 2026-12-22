@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.6.0](https://github.com/dan-petty/resume/compare/v0.5.0...v0.6.0) (2026-12-22)
+
+
+### Features
+
+* **ci:** open a profile sync issue at each release ([#26](https://github.com/dan-petty/resume/issues/26)) ([d9a41b1](https://github.com/dan-petty/resume/commit/d9a41b16086fcd3423ecf21b9299858547599d3f9ae8c28ffe6707d44641aac1)), refs [#25](https://github.com/dan-petty/resume/issues/25)
+
 ## [0.5.0](https://github.com/dan-petty/resume/compare/v0.4.0...v0.5.0) (2026-12-22)
 
 
