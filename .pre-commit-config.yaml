@@ -48,7 +48,7 @@ repos:
       - id: private-data-guard
 
   - repo: https://github.com/commitizen-tools/commitizen
-    rev: v4.21.0
+    rev: v4.21.1
     hooks:
       # The arguments of a hook replace those of the hook definition, so each one repeats its
       # defaults. pre-commit appends the file name after --commit-msg-file.
