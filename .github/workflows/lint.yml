@@ -1,0 +1,23 @@
+name: Lint
+
+# actionlint checks the workflows of this repository, shellcheck checks the tracked *.sh files,
+# zizmor checks .github/, and the validator of Renovate checks .github/renovate.json, through the
+# reusable workflow lint.yml of dan-petty/github-workflows. The check has the name
+# "Workflows / Lint". The workflow has no path filter, so each pull request reports the check and a
+# ruleset can require it. This repository owns this file: the repository template does not render it.
+# The caller pins the commit of a release tag of dan-petty/github-workflows, with the tag in a
+# comment, and Renovate updates both.
+on:
+  pull_request:
+  push:
+    branches:
+      - main
+
+permissions: {}
+
+jobs:
+  workflows:
+    name: Workflows
+    uses: dan-petty/github-workflows/.github/workflows/lint.yml@ce845a2caaadca32c8151f0558f21079288b8d1d # v0.26.0
+    permissions:
+      contents: read # Check out the repository.
