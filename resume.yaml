@@ -48,6 +48,7 @@ cv:
     Experience:
       - company: Georgia Department of Transportation (Contractor)
         position: Network Observability Administrator
+        location: Remote
         start_date: 2026-07
         end_date: present
         highlights:
@@ -91,7 +92,7 @@ cv:
             AWS Lambda for a major financial client.
       - company: Sony Corporation of America
         position: Senior Cloud Engineer
-        location: Herndon, VA
+        location: Remote
         start_date: 2020-11
         end_date: 2023-08
         summary: Worked with the organization to manage and secure cloud infrastructure.
@@ -120,7 +121,7 @@ cv:
             highly available distributed systems.
       - company: MJ Freeway
         position: AWS Architect
-        location: Denver, CO
+        location: Remote
         start_date: 2018-09
         end_date: 2019-12
         summary: Managed AWS infrastructure and improved deployment and automation processes.
@@ -198,7 +199,7 @@ cv:
     Certifications:
       - bullet: AWS Certified DevOps Engineer – Professional, Developer – Associate and SysOps
           Administrator – Associate (through Jun 2027)
-      - bullet: "Earlier: Certified Kubernetes Administrator (expired); AWS Certified Security –
+      - bullet: "Earlier: Certified Kubernetes Administrator (2023 – 2026); AWS Certified Security –
           Specialty (2022 – 2025); AWS Certified Solutions Architect – Professional (2018 – 2024) and
           Associate (2016 – 2024); Google Cloud Certified – Professional Cloud Architect (2020 – 2022)
           and Professional Cloud Developer (2020 – 2022); Cisco Certified Network Associate (2014 –

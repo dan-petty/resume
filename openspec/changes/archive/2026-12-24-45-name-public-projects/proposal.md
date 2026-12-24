@@ -4,7 +4,7 @@
 A reader who gets only the PDF sees no public project of the owner, and the summary and the skills list are older than the experience below them (#45). One expired certification has no date, so it can read as valid.
 
 ## What Changes
-- `resume.yaml`: a section `Public projects`, a summary with facts, a skills list that agrees with the experience and the public repositories, verb sentences for MJ Freeway, AppliedTrust and Hawaiian Airlines, the name "CDS Global", and one section `Certifications` that says which entry is expired.
+- `resume.yaml`: a section `Public projects`, a summary with facts, a skills list that agrees with the experience and the public repositories, verb sentences for MJ Freeway, AppliedTrust and Hawaiian Airlines, the name "CDS Global", the location "Remote" for the Georgia Department of Transportation, Sony and MJ Freeway, and one section `Certifications` with the years of each earlier entry.
 - `resume.yaml`, key `design`: smaller spaces and a narrower date column, so that the PDF stays at 2 pages.
 - `markdown/Header.j2.md`: the link to the PDF is the first line below the heading.
 - `.github/workflows/pages.yml`: the site name is "Dan Petty".

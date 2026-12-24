@@ -6,7 +6,7 @@ Kind: data. Reads: `README.md` of dan-petty/devops-cli, dan-petty/infra, dan-pet
 Changes: `resume.yaml`, `README.md`.
 
 - [x] 1.1 Write the summary, the skills list, the section `Public projects`, the bullets and the section `Certifications`.
-  - Verification: `$ grep -c 'Certified Kubernetes Administrator (expired)' README.md`
+  - Verification: `$ grep -c 'Certified Kubernetes Administrator (2023 – 2026)' README.md`
 - [x] 1.2 Set the spaces so that the PDF has 2 pages and splits no job, and look at both pages.
   - Verification: `$ make resume`
 

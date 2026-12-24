@@ -31,7 +31,7 @@ Each certification that is not valid SHALL have its range of years or the word "
 
 #### Scenario: The Kubernetes certification is expired
 
-- **WHEN** `grep -c 'Certified Kubernetes Administrator (expired)' README.md` runs
+- **WHEN** `grep -c 'Certified Kubernetes Administrator (2023 – 2026)' README.md` runs
 - **THEN** it prints `1`
 
 ### Requirement: The PDF has two pages

@@ -37,6 +37,8 @@ Cloud and DevOps engineer who has built and modernized infrastructure since 2015
 # Experience
 ## **Georgia Department of Transportation (Contractor)**, Network Observability Administrator
 
+Remote
+
 July 2026 – present
 
 - Developed internal observability tooling and dashboards (Grafana, Prometheus, network cloud APIs).
@@ -87,7 +89,7 @@ Helped major clients in the retail and financial sectors implement cloud-native 
 
 ## **Sony Corporation of America**, Senior Cloud Engineer
 
-Herndon, VA
+Remote
 
 Nov 2020 – Aug 2023
 
@@ -121,7 +123,7 @@ Worked with clients to better implement DevOps practices.
 
 ## **MJ Freeway**, AWS Architect
 
-Denver, CO
+Remote
 
 Sept 2018 – Dec 2019
 
@@ -218,4 +220,4 @@ Mar 2003 – Oct 2010
 # Certifications
 - AWS Certified DevOps Engineer – Professional, Developer – Associate and SysOps Administrator – Associate (through Jun 2027)
 
-- Earlier: Certified Kubernetes Administrator (expired); AWS Certified Security – Specialty (2022 – 2025); AWS Certified Solutions Architect – Professional (2018 – 2024) and Associate (2016 – 2024); Google Cloud Certified – Professional Cloud Architect (2020 – 2022) and Professional Cloud Developer (2020 – 2022); Cisco Certified Network Associate (2014 – 2017).
+- Earlier: Certified Kubernetes Administrator (2023 – 2026); AWS Certified Security – Specialty (2022 – 2025); AWS Certified Solutions Architect – Professional (2018 – 2024) and Associate (2016 – 2024); Google Cloud Certified – Professional Cloud Architect (2020 – 2022) and Professional Cloud Developer (2020 – 2022); Cisco Certified Network Associate (2014 – 2017).
