@@ -1,24 +1,38 @@
 # Dan Petty - Cloud DevOps
 
+- [Download the resume (PDF)](https://github.com/dan-petty/resume/releases/latest/download/daniel-petty-resume.pdf)
 - Email: [contact@danielpetty.com](mailto:contact@danielpetty.com)
 - Location: Salt Lake City, UT
 - LinkedIn: [danpetty](https://linkedin.com/in/danpetty)
 - GitHub: [dan-petty](https://github.com/dan-petty)
-- PDF: [daniel-petty-resume.pdf](https://github.com/dan-petty/resume/releases/latest/download/daniel-petty-resume.pdf) of the latest release
+
 
 # Summary
-Experienced DevOps engineer with a background in cloud architecture, automation, and infrastructure management. Strong track record of implementing successful DevOps practices, improving deployment and automation processes, and implementing infrastructure as code. Skilled at using a range of tools and technologies, including AWS, Terraform, GitLab, and Ansible.
+Cloud and DevOps engineer who has built and modernized infrastructure since 2015 for retail, financial-services, media and aviation organizations on AWS, Google Cloud and Kubernetes. Work includes reusable Terraform modules, GitLab on EKS, Kubernetes workloads tuned from load tests, and observability with Grafana, Prometheus, Datadog and Sumo Logic. Has mentored and coached teams on the effective use of large language models. Author of the open-source devops-cli.
 
 # Technical proficiencies
-**Platforms:** AWS, Google Cloud, Linux
+**Cloud:** AWS (EKS, Lambda, IAM, WAF, Aurora, CloudFormation), Google Cloud (GKE)
 
-**Networking Tools:** VPC, IP/Routing, DNS, APIs, VPN
+**Containers:** Kubernetes, Helm, Kustomize, Argo CD, Docker
 
-**Equipment:** Servers, Cloud Infrastructure
+**Infrastructure as code:** Terraform, OpenTofu, Pulumi, Ansible, Packer
 
-**Applications:** Git, Docker, Kubernetes, Jenkins, Ansible, Terraform, Packer, Nagios, Prometheus, Nessus
+**CI/CD:** Git, GitLab CI, GitHub Actions, Jenkins, Bitbucket Pipelines
 
-**Languages:** Python, JavaScript, Bash/PowerShell Scripting, HashiCorp HCL
+**Observability:** Grafana, Prometheus, Datadog, Sumo Logic, CloudWatch, Splunk, New Relic, Nagios
+
+**AI engineering:** LLM agents, retrieval-augmented generation (RAG), Model Context Protocol (MCP)
+
+**Systems and networking:** Linux, VPC, IP routing, DNS, VPN, firewalls
+
+**Languages:** Python, Bash, PowerShell, JavaScript, HCL
+
+# Public projects
+- [devops-cli](https://github.com/dan-petty/devops-cli): workstation CLI for SREs. Git, Kubernetes, Argo CD, Grafana and Prometheus workflows, code review where static scanners find the defects and AI models explain them, and an MCP server.
+
+- [infra](https://github.com/dan-petty/infra) and [github-workflows](https://github.com/dan-petty/github-workflows): OpenTofu modules for EKS, AKS, GKE and GitHub, Ansible roles for k3s, Kustomize bases and Helm values, validated in CI; reusable GitHub Actions workflows and a Copier template for new repositories.
+
+- [Technoscaper](https://dan-petty.github.io/technoscaper/): a 3D world of technology to explore in the browser, with real places, networks and machines.
 
 # Experience
 ## **Georgia Department of Transportation (Contractor)**, Network Observability Administrator
@@ -27,13 +41,13 @@ July 2026 – present
 
 - Developed integrated internal observability tooling and dashboards (Grafana, Prometheus, network cloud APIs).
 
-- Added visibility of availability and performance for critical systems at regional levels.
+- Made the availability and performance of critical systems visible by region.
 
 - Collaborated in the development of the organizational network alerting policy and event flow.
 
 
 
-## **CDSGlobal**, DevOps Engineer
+## **CDS Global**, DevOps Engineer
 
 Remote
 
@@ -113,15 +127,13 @@ Sept 2018 – Dec 2019
 
 Managed AWS infrastructure and improved deployment and automation processes.
 
+- Migrated the database to Amazon Aurora with zero downtime.
+
 - Implemented blue/green deployments and resource autoscaling.
 
-- Zero-downtime database migration to Amazon Aurora.
+- Automated infrastructure with CloudFormation, Terraform, Bitbucket Pipelines and AWS Lambda.
 
-- AWS infrastructure development (CloudFormation).
-
-- Infrastructure automation (Terraform, Bitbucket Pipelines, AWS Lambda).
-
-- System and resource monitoring (Splunk, CloudWatch, Bugsnag, New Relic).
+- Monitored systems with Splunk, CloudWatch, Bugsnag and New Relic.
 
 
 
@@ -133,17 +145,13 @@ Aug 2015 – May 2016, Aug 2017 – Dec 2017
 
 Deployed and maintained IT infrastructure using DevOps practices to improve security and management.
 
-- Infrastructure automation (Terraform, Ansible, Docker, Git, Jenkins).
+- Automated infrastructure with Terraform, Ansible, Docker, Git and Jenkins, and planned and managed AWS resources.
 
-- AWS resource planning and management.
+- Monitored systems and networks with Nagios/Icinga, Prometheus and CloudWatch.
 
-- System and network resource monitoring (Nagios/Icinga, Prometheus, CloudWatch).
+- Reviewed and hardened firewall configurations (Cisco, Juniper, SolarWinds, Nessus).
 
-- Backup operations including scheduling, reporting, and tape library management (Bacula).
-
-- Firewall configuration review and hardening (Cisco, Juniper, SolarWinds, Nessus).
-
-- VPN account access provisioning (OpenLDAP, OpenVPN).
+- Managed VPN access (OpenLDAP, OpenVPN) and backup scheduling, reporting and tape libraries (Bacula).
 
 
 
@@ -155,15 +163,11 @@ June 2016 – Oct 2016
 
 Supported cloud web infrastructure development.
 
-- Amazon Web Services (CloudFormation, API Gateway, AWS PowerShell).
+- Developed PCI-compliant AWS infrastructure with CloudFormation, API Gateway and AWS PowerShell.
 
-- Continuous integration and continuous deployment (Visual Studio Team Services, Octopus Deploy).
+- Built and deployed server images with Packer and PowerShell, and ran CI/CD with Visual Studio Team Services and Octopus Deploy.
 
-- Cloud server image build and deployment (Packer, PowerShell).
-
-- Cloud provider migration and troubleshooting.
-
-- PCI-compliant infrastructure.
+- Supported and troubleshot a cloud provider migration.
 
 
 
@@ -212,11 +216,6 @@ Mar 2003 – Oct 2010
 - Associate of General Studies – Central Texas College
 
 # Certifications
-- AWS Certified DevOps Engineer – Professional (through Jun 2027)
+- AWS Certified DevOps Engineer – Professional, Developer – Associate and SysOps Administrator – Associate (through Jun 2027)
 
-- AWS Certified Developer – Associate (through Jun 2027)
-
-- AWS Certified SysOps Administrator – Associate (through Jun 2027)
-
-# Earlier certifications
-Certified Kubernetes Administrator; AWS Certified Security – Specialty (2022 – 2025); AWS Certified Solutions Architect – Professional (2018 – 2024) and Associate (2016 – 2024); Google Cloud Certified – Professional Cloud Architect (2020 – 2022) and Professional Cloud Developer (2020 – 2022); Cisco Certified Network Associate (2014 – 2017).
+- Earlier: Certified Kubernetes Administrator (expired); AWS Certified Security – Specialty (2022 – 2025); AWS Certified Solutions Architect – Professional (2018 – 2024) and Associate (2016 – 2024); Google Cloud Certified – Professional Cloud Architect (2020 – 2022) and Professional Cloud Developer (2020 – 2022); Cisco Certified Network Associate (2014 – 2017).
