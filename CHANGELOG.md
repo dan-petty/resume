@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.7.0](https://github.com/dan-petty/resume/compare/v0.6.0...v0.7.0) (2026-12-24)
+
+
+### Features
+
+* name the public projects and refresh the resume text ([#46](https://github.com/dan-petty/resume/issues/46)) ([ac56c11](https://github.com/dan-petty/resume/commit/ac56c11a79c6f9dd7e63d0b50edf5bd6602d15e7e57c2196c623089bf8694024)), refs [#45](https://github.com/dan-petty/resume/issues/45)
+
 ## [0.6.0](https://github.com/dan-petty/resume/compare/v0.5.0...v0.6.0) (2026-12-22)
 
 
