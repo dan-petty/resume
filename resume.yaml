@@ -12,34 +12,52 @@ cv:
       username: dan-petty
   sections:
     Summary:
-      - Experienced DevOps engineer with a background in cloud architecture, automation, and
-        infrastructure management. Strong track record of implementing successful DevOps
-        practices, improving deployment and automation processes, and implementing infrastructure
-        as code. Skilled at using a range of tools and technologies, including AWS, Terraform,
-        GitLab, and Ansible.
+      - Cloud and DevOps engineer who has built and modernized infrastructure since 2015 for retail,
+        financial-services, media and aviation organizations on AWS, Google Cloud and Kubernetes.
+        Work includes reusable Terraform modules, GitLab on EKS, Kubernetes workloads tuned from load
+        tests, and observability with Grafana, Prometheus, Datadog and Sumo Logic. Has mentored and
+        coached teams on the effective use of large language models. Author of the open-source
+        devops-cli.
     Technical proficiencies:
-      - label: Platforms
-        details: AWS, Google Cloud, Linux
-      - label: Networking Tools
-        details: VPC, IP/Routing, DNS, APIs, VPN
-      - label: Equipment
-        details: Servers, Cloud Infrastructure
-      - label: Applications
-        details: Git, Docker, Kubernetes, Jenkins, Ansible, Terraform, Packer, Nagios, Prometheus, Nessus
+      - label: Cloud
+        details: AWS (EKS, Lambda, IAM, WAF, Aurora, CloudFormation), Google Cloud (GKE)
+      - label: Containers
+        details: Kubernetes, Helm, Kustomize, Argo CD, Docker
+      - label: Infrastructure as code
+        details: Terraform, OpenTofu, Pulumi, Ansible, Packer
+      - label: CI/CD
+        details: Git, GitLab CI, GitHub Actions, Jenkins, Bitbucket Pipelines
+      - label: Observability
+        details: Grafana, Prometheus, Datadog, Sumo Logic, CloudWatch, Splunk, New Relic, Nagios
+      - label: AI engineering
+        details: LLM agents, retrieval-augmented generation (RAG), Model Context Protocol (MCP)
+      - label: Systems and networking
+        details: Linux, VPC, IP routing, DNS, VPN, firewalls
       - label: Languages
-        details: Python, JavaScript, Bash/PowerShell Scripting, HashiCorp HCL
+        details: Python, Bash, PowerShell, JavaScript, HCL
+    Public projects:
+      - bullet: "[devops-cli](https://github.com/dan-petty/devops-cli): workstation CLI for SREs. Git,
+          Kubernetes, Argo CD, Grafana and Prometheus workflows, code review where static scanners
+          find the defects and AI models explain them, and an MCP server."
+      - bullet: "[infra](https://github.com/dan-petty/infra) and
+          [github-workflows](https://github.com/dan-petty/github-workflows): OpenTofu modules for EKS,
+          AKS, GKE and GitHub, Ansible roles for k3s, Kustomize bases and Helm values, validated in
+          CI; reusable GitHub Actions workflows and a Copier template for new repositories."
+      - bullet: "[Technoscaper](https://dan-petty.github.io/technoscaper/): a 3D world of technology to
+          explore in the browser, with real places, networks and machines."
     Experience:
       - company: Georgia Department of Transportation (Contractor)
         position: Network Observability Administrator
+        location: Remote
         start_date: 2026-07
         end_date: present
         highlights:
-          - Developed integrated internal observability tooling and dashboards (Grafana, Prometheus,
+          - Developed internal observability tooling and dashboards (Grafana, Prometheus,
             network cloud APIs).
-          - Added visibility of availability and performance for critical systems at regional levels.
+          - Made the availability and performance of critical systems visible by region.
           - Collaborated in the development of the organizational network alerting policy and event
             flow.
-      - company: CDSGlobal
+      - company: CDS Global
         position: DevOps Engineer
         location: Remote
         start_date: 2025-09
@@ -74,7 +92,7 @@ cv:
             AWS Lambda for a major financial client.
       - company: Sony Corporation of America
         position: Senior Cloud Engineer
-        location: Herndon, VA
+        location: Remote
         start_date: 2020-11
         end_date: 2023-08
         summary: Worked with the organization to manage and secure cloud infrastructure.
@@ -103,16 +121,15 @@ cv:
             highly available distributed systems.
       - company: MJ Freeway
         position: AWS Architect
-        location: Denver, CO
+        location: Remote
         start_date: 2018-09
         end_date: 2019-12
         summary: Managed AWS infrastructure and improved deployment and automation processes.
         highlights:
+          - Migrated the database to Amazon Aurora with zero downtime.
           - Implemented blue/green deployments and resource autoscaling.
-          - Zero-downtime database migration to Amazon Aurora.
-          - AWS infrastructure development (CloudFormation).
-          - Infrastructure automation (Terraform, Bitbucket Pipelines, AWS Lambda).
-          - System and resource monitoring (Splunk, CloudWatch, Bugsnag, New Relic).
+          - Automated infrastructure with CloudFormation, Terraform, Bitbucket Pipelines and AWS Lambda.
+          - Monitored systems with Splunk, CloudWatch, Bugsnag and New Relic.
       - company: AppliedTrust
         position: Senior Engineer
         location: Boulder, CO
@@ -120,12 +137,12 @@ cv:
         summary: Deployed and maintained IT infrastructure using DevOps practices to improve security
           and management.
         highlights:
-          - Infrastructure automation (Terraform, Ansible, Docker, Git, Jenkins).
-          - AWS resource planning and management.
-          - System and network resource monitoring (Nagios/Icinga, Prometheus, CloudWatch).
-          - Backup operations including scheduling, reporting, and tape library management (Bacula).
-          - Firewall configuration review and hardening (Cisco, Juniper, SolarWinds, Nessus).
-          - VPN account access provisioning (OpenLDAP, OpenVPN).
+          - Automated infrastructure with Terraform, Ansible, Docker, Git and Jenkins, and planned and
+            managed AWS resources.
+          - Monitored systems and networks with Nagios/Icinga, Prometheus and CloudWatch.
+          - Reviewed and hardened firewall configurations (Cisco, Juniper, SolarWinds, Nessus).
+          - Managed VPN access (OpenLDAP, OpenVPN) and backup scheduling, reporting and tape libraries
+            (Bacula).
       - company: Hawaiian Airlines
         position: AWS DevOps Engineer
         location: Denver, CO
@@ -133,12 +150,11 @@ cv:
         end_date: 2016-10
         summary: Supported cloud web infrastructure development.
         highlights:
-          - Amazon Web Services (CloudFormation, API Gateway, AWS PowerShell).
-          - Continuous integration and continuous deployment (Visual Studio Team Services, Octopus
-            Deploy).
-          - Cloud server image build and deployment (Packer, PowerShell).
-          - Cloud provider migration and troubleshooting.
-          - PCI-compliant infrastructure.
+          - Developed PCI-compliant AWS infrastructure with CloudFormation, API Gateway and AWS
+            PowerShell.
+          - Built and deployed server images with Packer and PowerShell, and ran CI/CD with Visual
+            Studio Team Services and Octopus Deploy.
+          - Supported and troubleshot a cloud provider migration.
       - company: Global Capacity
         position: Customer Resolution Team – DevOps
         location: Glendale, CO
@@ -181,20 +197,19 @@ cv:
     Education:
       - bullet: Associate of General Studies – Central Texas College
     Certifications:
-      - bullet: AWS Certified DevOps Engineer – Professional (through Jun 2027)
-      - bullet: AWS Certified Developer – Associate (through Jun 2027)
-      - bullet: AWS Certified SysOps Administrator – Associate (through Jun 2027)
-    Earlier certifications:
-      - Certified Kubernetes Administrator; AWS Certified Security – Specialty (2022 – 2025); AWS
-        Certified Solutions Architect – Professional (2018 – 2024) and Associate (2016 – 2024); Google
-        Cloud Certified – Professional Cloud Architect (2020 – 2022) and Professional Cloud
-        Developer (2020 – 2022); Cisco Certified Network Associate (2014 – 2017).
+      - bullet: AWS Certified DevOps Engineer – Professional, Developer – Associate and SysOps
+          Administrator – Associate (through Jun 2027)
+      - bullet: "Earlier: Certified Kubernetes Administrator (2023 – 2026); AWS Certified Security –
+          Specialty (2022 – 2025); AWS Certified Solutions Architect – Professional (2018 – 2024) and
+          Associate (2016 – 2024); Google Cloud Certified – Professional Cloud Architect (2020 – 2022)
+          and Professional Cloud Developer (2020 – 2022); Cisco Certified Network Associate (2014 –
+          2017)."
 design:
   theme: classic
   page:
     size: us-letter
-    top_margin: 0.55in
-    bottom_margin: 0.55in
+    top_margin: 0.5in
+    bottom_margin: 0.5in
     left_margin: 0.6in
     right_margin: 0.6in
     show_top_note: false
@@ -210,6 +225,7 @@ design:
     footer: rgb(95, 95, 89)
     top_note: rgb(95, 95, 89)
   typography:
+    line_spacing: 0.55em
     alignment: left
     font_size:
       body: 9pt
@@ -221,17 +237,18 @@ design:
       connections: Source Sans 3
       section_titles: Source Sans 3
   header:
-    space_below_name: 0.35cm
-    space_below_headline: 0.35cm
-    space_below_connections: 0.35cm
+    space_below_name: 0.25cm
+    space_below_headline: 0.25cm
+    space_below_connections: 0.4cm
   section_titles:
-    space_above: 0.35cm
+    space_above: 0.45cm
     space_below: 0.2cm
   sections:
     show_time_spans_in: []
-    space_between_regular_entries: 0.9em
+    space_between_regular_entries: 0.75em
+    space_between_text_based_entries: 0.2em
   entries:
-    date_and_location_width: 3.3cm
+    date_and_location_width: 2.9cm
 settings:
   render_command:
     output_folder: build

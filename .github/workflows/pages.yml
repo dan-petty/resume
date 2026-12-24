@@ -34,6 +34,7 @@ jobs:
       id-token: write # Authenticate the Pages deployment via OIDC.
     with:
       deploy: true
+      site-title: Dan Petty
       project-review-url: ${{ vars.PROJECT_REVIEW_URL }}
       runs-on: ${{ vars.RUNNER }}
       container: ${{ vars.RUNNER == '' }}

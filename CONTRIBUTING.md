@@ -13,7 +13,7 @@ Read the resume:
 | :--- | :--- |
 | `resume.yaml` | The content, the design and the build settings. Edit this file to change the resume. |
 | `README.md` | The Markdown page that RenderCV writes. Do not edit it by hand. |
-| `markdown/Header.j2.md` | The template of the head of `README.md`: the title, the headline, the contact lines and the link to the PDF. |
+| `markdown/Header.j2.md` | The template of the head of `README.md`: the title, the link to the PDF and the contact lines. |
 | `build/` | The PDF and the Typst source that RenderCV writes. Git does not hold this folder. |
 | `Makefile` | The build commands and the RenderCV version. |
 | `.github/workflows/publish.yml` | The job that builds the PDF of a release and attaches it. |
@@ -33,10 +33,10 @@ make check    # fail when README.md is not the output of resume.yaml
 ## Change the resume
 
 1. Edit `resume.yaml`.
-2. Run `make resume` and read the PDF.
+2. Run `make resume` and read the PDF. It has 2 pages, and no job is split between them. If a change makes it longer, shorten the older jobs first.
 3. Commit `resume.yaml` and `README.md` together.
 
-After the merge to `main`, the workflow `Pages` publishes `README.md` as the home page of the site. The site is that one page: the key `docs.unpublished` of `.devops/project.toml` keeps `AGENTS.md`, `CHANGELOG.md` and this file out of it.
+After the merge to `main`, the workflow `Pages` publishes `README.md` as the home page of the site. The site is that one page: the key `docs.unpublished` of `.devops/project.toml` keeps `AGENTS.md`, `CHANGELOG.md` and this file out of it. The input `site-title` of `.github/workflows/pages.yml` gives the name of the site.
 
 ## Release
 

@@ -36,7 +36,12 @@ headline of `resume.yaml`. The page SHALL hold no separate line for the headline
 
 ### Requirement: The README links the PDF of the latest release
 
-The head of `README.md` SHALL link `daniel-petty-resume.pdf` of the latest release.
+The first line below the level-1 heading of `README.md` SHALL link `daniel-petty-resume.pdf` of the latest release.
+
+#### Scenario: The link is the first line of the head
+
+- **WHEN** `sed -n 3p README.md` runs
+- **THEN** it prints `- [Download the resume (PDF)](https://github.com/dan-petty/resume/releases/latest/download/daniel-petty-resume.pdf)`
 
 #### Scenario: The link is in the head
 
@@ -51,3 +56,39 @@ The file `.devops/project.toml` SHALL name `AGENTS.md`, `CHANGELOG.md` and `CONT
 
 - **WHEN** `devops docs site build --renderer vue --strict --output <dir>` runs
 - **THEN** `index.html` is the only HTML file of `<dir>`, `search-index.json` holds one entry, and `index.html` holds no link to `AGENTS/`, `CHANGELOG/` or `CONTRIBUTING/`
+
+### Requirement: The resume names the public projects
+
+The resume SHALL have a section `Public projects` before the section `Experience`. Each entry SHALL link the public page or the repository of its project.
+
+#### Scenario: The page links each project
+
+- **WHEN** `sed -n '/^# Public projects/,/^# Experience/p' README.md` runs
+- **THEN** the output links `github.com/dan-petty/devops-cli`, `github.com/dan-petty/infra`, `github.com/dan-petty/github-workflows` and `dan-petty.github.io/technoscaper`
+
+### Requirement: An expired certification says so
+
+Each certification that is not valid SHALL have its range of years or the word "expired" next to its name.
+
+#### Scenario: The Kubernetes certification is expired
+
+- **WHEN** `grep -c 'Certified Kubernetes Administrator (2023 – 2026)' README.md` runs
+- **THEN** it prints `1`
+
+### Requirement: The PDF has two pages
+
+The PDF that `make resume` writes SHALL have 2 pages, and no job SHALL be split between them.
+
+#### Scenario: The page count
+
+- **WHEN** `make resume` runs and an agent or a person opens `build/daniel-petty-resume.pdf`
+- **THEN** the footer of the last page ends with `2/2`, and page 2 starts with the first line of a job
+
+### Requirement: The site has the name of the person
+
+The site SHALL have the name "Dan Petty", which `.github/workflows/pages.yml` gives in the input `site-title`.
+
+#### Scenario: The brand of the site
+
+- **WHEN** `devops docs site build --renderer vue --strict --site-title "Dan Petty" --output <dir>` runs
+- **THEN** the title element of `<dir>/index.html` ends with "Dan Petty"

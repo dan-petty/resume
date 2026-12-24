@@ -79,9 +79,10 @@ ${cut_note}
 | Heading (name and headline) | Headline |
 | Summary | About |
 | Technical proficiencies | Skills |
+| Public projects | Projects |
 | Experience, Earlier experience | Experience, one position for each entry |
 | Education | Education |
-| Certifications, Earlier certifications | Licenses & certifications |
+| Certifications | Licenses & certifications |
 
 At an upload of a resume, Dice offers to read the skills from it. Correct each other field of the Dice profile by hand.
 
