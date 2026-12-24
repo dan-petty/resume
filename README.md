@@ -39,7 +39,7 @@ Cloud and DevOps engineer who has built and modernized infrastructure since 2015
 
 July 2026 – present
 
-- Developed integrated internal observability tooling and dashboards (Grafana, Prometheus, network cloud APIs).
+- Developed internal observability tooling and dashboards (Grafana, Prometheus, network cloud APIs).
 
 - Made the availability and performance of critical systems visible by region.
 

@@ -51,7 +51,7 @@ cv:
         start_date: 2026-07
         end_date: present
         highlights:
-          - Developed integrated internal observability tooling and dashboards (Grafana, Prometheus,
+          - Developed internal observability tooling and dashboards (Grafana, Prometheus,
             network cloud APIs).
           - Made the availability and performance of critical systems visible by region.
           - Collaborated in the development of the organizational network alerting policy and event
@@ -238,9 +238,9 @@ design:
   header:
     space_below_name: 0.25cm
     space_below_headline: 0.25cm
-    space_below_connections: 0.25cm
+    space_below_connections: 0.4cm
   section_titles:
-    space_above: 0.3cm
+    space_above: 0.45cm
     space_below: 0.2cm
   sections:
     show_time_spans_in: []
