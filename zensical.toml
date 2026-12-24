@@ -1,0 +1,9 @@
+# The settings of the site https://dan-petty.github.io/resume/. `devops docs site build` reads them
+# for the description and the link preview of each page. The input `site-title` of
+# .github/workflows/pages.yml gives the title.
+
+[project]
+site_name = "Dan Petty"
+site_description = "Dan Petty is a cloud and DevOps engineer who works with AWS, Google Cloud, Kubernetes, Terraform and observability. Full work history and a PDF."
+site_url = "https://dan-petty.github.io/resume/"
+repo_url = "https://github.com/dan-petty/resume"

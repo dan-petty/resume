@@ -36,7 +36,7 @@ make check    # fail when README.md is not the output of resume.yaml
 2. Run `make resume` and read the PDF. It has 2 pages, and no job is split between them. If a change makes it longer, shorten the older jobs first.
 3. Commit `resume.yaml` and `README.md` together.
 
-After the merge to `main`, the workflow `Pages` publishes `README.md` as the home page of the site. The site is that one page: the key `docs.unpublished` of `.devops/project.toml` keeps `AGENTS.md`, `CHANGELOG.md` and this file out of it. The input `site-title` of `.github/workflows/pages.yml` gives the name of the site.
+After the merge to `main`, the workflow `Pages` publishes `README.md` as the home page of the site. The site is that one page: the key `docs.unpublished` of `.devops/project.toml` keeps `AGENTS.md`, `CHANGELOG.md` and this file out of it. The input `site-title` of `.github/workflows/pages.yml` gives the name of the site. The file `zensical.toml` gives the description and the address that a search engine and a link preview show. The workflow does not start on a change of that file alone: start it with `devops gh workflow run pages.yml`.
 
 ## Release
 
