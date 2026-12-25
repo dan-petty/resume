@@ -5,7 +5,7 @@ No job checks that `README.md` is the output of `resume.yaml`. A pull request th
 
 ## What Changes
 - `.pre-commit-config.yaml`: the local hook `readme-output` runs `make check` on a change of `resume.yaml`, `README.md`, `Makefile` or a template in `markdown/`.
-- `Makefile`: the target `check` renders only the Markdown page.
+- `Makefile`: the target `check` renders only the Markdown page, and fails when Git does not hold `README.md`.
 - `.copier-answers.yml` and the workflows of the template: the version v0.25.0 of dan-petty/github-workflows, whose job Pre-commit runs in an image with RenderCV.
 - `CONTRIBUTING.md`: what the hook does, and what to do when it fails.
 
