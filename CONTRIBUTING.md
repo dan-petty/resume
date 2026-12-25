@@ -17,6 +17,7 @@ Read the resume:
 | `build/` | The PDF and the Typst source that RenderCV writes. Git does not hold this folder. |
 | `Makefile` | The build commands and the RenderCV version. |
 | `.github/workflows/publish.yml` | The job that builds the PDF of a release and attaches it. |
+| `.github/workflows/lint.yml` | The check of the workflows, the shell scripts and the Renovate config, from dan-petty/github-workflows. |
 | `.github/scripts/profile-sync-issue.sh` | The script that opens the issue "Sync LinkedIn and Dice to <tag>" for a release that changes the text of the resume. |
 
 RenderCV reads a template from a folder `markdown/` next to `resume.yaml` before its own template of the same name. Thus `markdown/Header.j2.md` replaces only the head of the page, and the sections come from the templates of RenderCV.
