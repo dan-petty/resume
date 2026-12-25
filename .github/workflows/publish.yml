@@ -8,8 +8,8 @@ name: Publish
 # the PDF from the commit of the tag, attaches it to the draft and then publishes the release, so
 # each published release holds its PDF.
 # The job runs in the devtools image, which holds RenderCV and its fonts. Renovate updates the tag
-# and the digest of the image. The Typst compiler downloads the package fontawesome from
-# packages.typst.org at the render (dan-petty/devtools#491).
+# and the digest of the image. The image also holds the Typst package fontawesome, which the render
+# reads from the cache folder that XDG_CACHE_HOME names, so the render needs no network.
 # After the PDF job, the job `profile-sync` opens the issue "Sync LinkedIn and Dice to <tag>" when
 # the release changes README.md. LinkedIn and Dice give no API that writes a profile, so that sync
 # is a task of the owner (CONTRIBUTING.md, "Sync the profiles").
@@ -33,7 +33,7 @@ jobs:
     runs-on: ubuntu-26.04
     timeout-minutes: 10
     container:
-      image: ghcr.io/dan-petty/devtools:1.17.19@sha256:a92e04641e27e47a3a7daa0a1186f54f8840f8cd863a488bf50dada2e253cdd7
+      image: ghcr.io/dan-petty/devtools:1.18.0@sha256:0ea60579ad5b00d6d2112bf5dab32266794e2437f68e71e48c5b97461cb9abea
     permissions:
       contents: write # Attach the PDF to the release, and publish it.
 
@@ -48,6 +48,8 @@ jobs:
       - name: Build the PDF
         id: build
         timeout-minutes: 5
+        env:
+          XDG_CACHE_HOME: /usr/local/share/rendercv-cache
         run: make resume
 
       # A second run for the same tag finds a published release, which takes no file. When that
