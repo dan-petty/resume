@@ -10,6 +10,10 @@ RENDERCV := $(if $(shell command -v rendercv 2>/dev/null),rendercv,uvx --from 'r
 resume:
 	$(RENDERCV) render resume.yaml
 
-# Fail when README.md is not the output of resume.yaml.
-check: resume
+# Fail when README.md is not the output of resume.yaml. The render writes only the Markdown page, so
+# the check does not download the Typst package that a PDF needs. A pre-commit hook runs this target.
+# git diff shows no difference for a file that Git does not hold, so git ls-files fails for it first.
+check:
+	$(RENDERCV) render --dont-generate-typst resume.yaml
+	git ls-files --error-unmatch README.md
 	git diff --exit-code -- README.md

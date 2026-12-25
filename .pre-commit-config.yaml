@@ -56,3 +56,16 @@ repos:
         args: [--allow-abort, --message-length-limit, "72", --commit-msg-file]
       - id: commitizen-branch
         args: [--rev-range, "origin/main..$PRE_COMMIT_TO_REF", --message-length-limit, "72"]
+
+  - repo: local
+    hooks:
+      # The page must be the output of its source. The hook runs on a change of each file that the
+      # output depends on, and of the output. When it fails, README.md in the work tree holds the
+      # correct output: add it to the commit. In CI, rendercv comes from the devtools image.
+      - id: readme-output
+        name: README.md is the output of resume.yaml
+        entry: make check
+        language: unsupported
+        files: ^(resume\.yaml|README\.md|Makefile|markdown/.+)$
+        pass_filenames: false
+        stages: [pre-commit]
