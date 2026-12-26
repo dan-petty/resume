@@ -33,7 +33,7 @@ jobs:
     runs-on: ubuntu-26.04
     timeout-minutes: 10
     container:
-      image: ghcr.io/dan-petty/devtools:1.18.0@sha256:0ea60579ad5b00d6d2112bf5dab32266794e2437f68e71e48c5b97461cb9abea
+      image: ghcr.io/dan-petty/devtools:1.18.3@sha256:5d4ba49d2d167141b5ce45698683e649c27ebbb14d04d1d9121442836cabe082
     permissions:
       contents: write # Attach the PDF to the release, and publish it.
 
