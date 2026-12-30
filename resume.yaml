@@ -228,7 +228,7 @@ design:
     footer: rgb(95, 95, 89)
     top_note: rgb(95, 95, 89)
   typography:
-    line_spacing: 0.55em
+    line_spacing: 0.5em
     alignment: left
     font_size:
       body: 9pt
@@ -244,11 +244,11 @@ design:
     space_below_headline: 0.25cm
     space_below_connections: 0.4cm
   section_titles:
-    space_above: 0.45cm
+    space_above: 0.4cm
     space_below: 0.2cm
   sections:
     show_time_spans_in: []
-    space_between_regular_entries: 0.75em
+    space_between_regular_entries: 0.7em
     space_between_text_based_entries: 0.2em
   entries:
     date_and_location_width: 2.9cm

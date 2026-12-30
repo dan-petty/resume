@@ -21,17 +21,17 @@ headline of `resume.yaml`. The page SHALL hold no separate line for the headline
 #### Scenario: The heading names the resume
 
 - **WHEN** `head -n 1 README.md` runs
-- **THEN** it prints `# Dan Petty - Cloud DevOps`
+- **THEN** it prints `# Dan Petty - Cloud and DevSecOps engineer`
 
 #### Scenario: The headline has no line of its own
 
-- **WHEN** `grep -c '^Cloud DevOps$' README.md` runs
+- **WHEN** `grep -c '^Cloud and DevSecOps engineer$' README.md` runs
 - **THEN** it prints `0`
 
 #### Scenario: The site shows the resume first
 
 - **WHEN** `devops docs site build --renderer vue --output <dir>` runs
-- **THEN** `<dir>/index.html` holds the level-1 heading "Dan Petty - Cloud DevOps" and the position of
+- **THEN** `<dir>/index.html` holds the level-1 heading "Dan Petty - Cloud and DevSecOps engineer" and the position of
   the first entry of the section `Experience` of `resume.yaml`
 
 ### Requirement: The README links the PDF of the latest release
@@ -91,7 +91,7 @@ The site SHALL have the name "Dan Petty", which `.github/workflows/pages.yml` gi
 #### Scenario: The brand of the site
 
 - **WHEN** `devops docs site build --renderer vue --strict --site-title "Dan Petty" --output <dir>` runs
-- **THEN** the title element of `<dir>/index.html` is "Dan Petty - Cloud DevOps"
+- **THEN** the title element of `<dir>/index.html` is "Dan Petty - Cloud and DevSecOps engineer"
 
 ### Requirement: The page has a description and a link preview
 

@@ -11,5 +11,5 @@ Kind: data. Changes: `resume.yaml`, `README.md`.
 
 Kind: data. Changes: `resume.yaml`.
 
-- [ ] 2.1 The PDF has 2 pages, and no job is split between them
+- [x] 2.1 The PDF has 2 pages, and no job is split between them
   - Verification: `$ make resume`
