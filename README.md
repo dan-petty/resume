@@ -32,7 +32,7 @@ Cloud and DevOps engineer who has built and modernized infrastructure since 2015
 
 - [infra](https://github.com/dan-petty/infra) and [github-workflows](https://github.com/dan-petty/github-workflows): OpenTofu modules for EKS, AKS, GKE and GitHub, Ansible roles for k3s, Kustomize bases and Helm values, validated in CI; reusable GitHub Actions workflows and a Copier template for new repositories.
 
-- [Technoscaper](https://dan-petty.github.io/technoscaper/): a 3D world of technology to explore in the browser, with real places, networks and machines.
+- [Technoscaper](https://technoscaper.danielpetty.com/): a 3D world of technology to explore in the browser, with real places, networks and machines.
 
 # Experience
 ## **Georgia Department of Transportation (Contractor)**, Network Observability Administrator

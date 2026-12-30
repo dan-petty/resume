@@ -64,7 +64,7 @@ The resume SHALL have a section `Public projects` before the section `Experience
 #### Scenario: The page links each project
 
 - **WHEN** `sed -n '/^# Public projects/,/^# Experience/p' README.md` runs
-- **THEN** the output links `github.com/dan-petty/devops-cli`, `github.com/dan-petty/infra`, `github.com/dan-petty/github-workflows` and `dan-petty.github.io/technoscaper`
+- **THEN** the output links `github.com/dan-petty/devops-cli`, `github.com/dan-petty/infra`, `github.com/dan-petty/github-workflows` and `technoscaper.danielpetty.com`
 
 ### Requirement: An expired certification says so
 

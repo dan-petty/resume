@@ -43,7 +43,7 @@ cv:
           [github-workflows](https://github.com/dan-petty/github-workflows): OpenTofu modules for EKS,
           AKS, GKE and GitHub, Ansible roles for k3s, Kustomize bases and Helm values, validated in
           CI; reusable GitHub Actions workflows and a Copier template for new repositories."
-      - bullet: "[Technoscaper](https://dan-petty.github.io/technoscaper/): a 3D world of technology to
+      - bullet: "[Technoscaper](https://technoscaper.danielpetty.com/): a 3D world of technology to
           explore in the browser, with real places, networks and machines."
     Experience:
       - company: Georgia Department of Transportation (Contractor)
