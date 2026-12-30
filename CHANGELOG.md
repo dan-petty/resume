@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.8.0](https://github.com/dan-petty/resume/compare/v0.7.0...v0.8.0) (2026-12-30)
+
+
+### Features
+
+* **resume:** add DevSecOps, a security line and project highlights ([#115](https://github.com/dan-petty/resume/issues/115)) ([cb75199](https://github.com/dan-petty/resume/commit/cb751993020e5f820e83ef7ddc11f9b5f35ed4b3962762b0713e63286d325eb3))
+
 ## [0.7.0](https://github.com/dan-petty/resume/compare/v0.6.0...v0.7.0) (2026-12-24)
 
 
