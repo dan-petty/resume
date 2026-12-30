@@ -2,7 +2,7 @@
 # PDF and the Markdown page. Run `make resume` after each change.
 cv:
   name: Daniel Petty
-  headline: Cloud DevOps
+  headline: Cloud and DevSecOps engineer
   location: Salt Lake City, UT
   email: contact@danielpetty.com
   social_networks:
@@ -12,8 +12,8 @@ cv:
       username: dan-petty
   sections:
     Summary:
-      - Cloud and DevOps engineer who has built and modernized infrastructure since 2015 for retail,
-        financial-services, media and aviation organizations on AWS, Google Cloud and Kubernetes.
+      - Cloud and DevSecOps engineer who has built and modernized infrastructure since 2015 for
+        retail, financial-services, media and aviation organizations on AWS, Google Cloud and Kubernetes.
         Work includes reusable Terraform modules, GitLab on EKS, Kubernetes workloads tuned from load
         tests, and observability with Grafana, Prometheus, Datadog and Sumo Logic. Has mentored and
         coached teams on the effective use of large language models. Author of the open-source
@@ -21,6 +21,8 @@ cv:
     Technical proficiencies:
       - label: Cloud
         details: AWS (EKS, Lambda, IAM, WAF, Aurora, CloudFormation), Google Cloud (GKE)
+      - label: Security
+        details: Attribute-based access control with IAM, AWS WAF, PCI DSS, firewall hardening
       - label: Containers
         details: Kubernetes, Helm, Kustomize, Argo CD, Docker
       - label: Infrastructure as code
@@ -36,13 +38,14 @@ cv:
       - label: Languages
         details: Python, Bash, PowerShell, JavaScript, HCL
     Public projects:
-      - bullet: "[devops-cli](https://github.com/dan-petty/devops-cli): workstation CLI for SREs. Git,
-          Kubernetes, Argo CD, Grafana and Prometheus workflows, code review where static scanners
-          find the defects and AI models explain them, and an MCP server."
-      - bullet: "[infra](https://github.com/dan-petty/infra) and
-          [github-workflows](https://github.com/dan-petty/github-workflows): OpenTofu modules for EKS,
-          AKS, GKE and GitHub, Ansible roles for k3s, Kustomize bases and Helm values, validated in
-          CI; reusable GitHub Actions workflows and a Copier template for new repositories."
+      - bullet: "[devops-cli](https://github.com/dan-petty/devops-cli): open source command-line tool
+          for SREs that finds security defects in code and infrastructure with Trivy, Semgrep,
+          Gitleaks and Bandit, runs them in a sandbox with no network access, and gives AI agents more
+          than 150 tools through an MCP server."
+      - bullet: "[infra](https://github.com/dan-petty/infra): tested infrastructure templates, with
+          OpenTofu modules for EKS, AKS and GKE, 32 Helm values templates, and Ansible roles for k3s."
+      - bullet: "[github-workflows](https://github.com/dan-petty/github-workflows): 17 reusable GitHub
+          Actions workflows, with secret scanning, Trivy scans and build provenance."
       - bullet: "[Technoscaper](https://technoscaper.danielpetty.com/): a 3D world of technology to
           explore in the browser, with real places, networks and machines."
     Experience:
@@ -225,7 +228,7 @@ design:
     footer: rgb(95, 95, 89)
     top_note: rgb(95, 95, 89)
   typography:
-    line_spacing: 0.55em
+    line_spacing: 0.5em
     alignment: left
     font_size:
       body: 9pt
@@ -241,11 +244,11 @@ design:
     space_below_headline: 0.25cm
     space_below_connections: 0.4cm
   section_titles:
-    space_above: 0.45cm
+    space_above: 0.4cm
     space_below: 0.2cm
   sections:
     show_time_spans_in: []
-    space_between_regular_entries: 0.75em
+    space_between_regular_entries: 0.7em
     space_between_text_based_entries: 0.2em
   entries:
     date_and_location_width: 2.9cm
