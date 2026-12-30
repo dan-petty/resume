@@ -1,4 +1,4 @@
-# Dan Petty - Cloud DevOps
+# Dan Petty - Cloud and DevSecOps engineer
 
 - [Download the resume (PDF)](https://github.com/dan-petty/resume/releases/latest/download/daniel-petty-resume.pdf)
 - Email: [contact@danielpetty.com](mailto:contact@danielpetty.com)
@@ -8,10 +8,12 @@
 
 
 # Summary
-Cloud and DevOps engineer who has built and modernized infrastructure since 2015 for retail, financial-services, media and aviation organizations on AWS, Google Cloud and Kubernetes. Work includes reusable Terraform modules, GitLab on EKS, Kubernetes workloads tuned from load tests, and observability with Grafana, Prometheus, Datadog and Sumo Logic. Has mentored and coached teams on the effective use of large language models. Author of the open-source devops-cli.
+Cloud and DevSecOps engineer who has built and modernized infrastructure since 2015 for retail, financial-services, media and aviation organizations on AWS, Google Cloud and Kubernetes. Work includes reusable Terraform modules, GitLab on EKS, Kubernetes workloads tuned from load tests, and observability with Grafana, Prometheus, Datadog and Sumo Logic. Has mentored and coached teams on the effective use of large language models. Author of the open-source devops-cli.
 
 # Technical proficiencies
 **Cloud:** AWS (EKS, Lambda, IAM, WAF, Aurora, CloudFormation), Google Cloud (GKE)
+
+**Security:** Attribute-based access control with IAM, AWS WAF, PCI DSS, firewall hardening
 
 **Containers:** Kubernetes, Helm, Kustomize, Argo CD, Docker
 
@@ -28,9 +30,11 @@ Cloud and DevOps engineer who has built and modernized infrastructure since 2015
 **Languages:** Python, Bash, PowerShell, JavaScript, HCL
 
 # Public projects
-- [devops-cli](https://github.com/dan-petty/devops-cli): workstation CLI for SREs. Git, Kubernetes, Argo CD, Grafana and Prometheus workflows, code review where static scanners find the defects and AI models explain them, and an MCP server.
+- [devops-cli](https://github.com/dan-petty/devops-cli): open source command-line tool for SREs that finds security defects in code and infrastructure with Trivy, Semgrep, Gitleaks and Bandit, runs them in a sandbox with no network access, and gives AI agents more than 150 tools through an MCP server.
 
-- [infra](https://github.com/dan-petty/infra) and [github-workflows](https://github.com/dan-petty/github-workflows): OpenTofu modules for EKS, AKS, GKE and GitHub, Ansible roles for k3s, Kustomize bases and Helm values, validated in CI; reusable GitHub Actions workflows and a Copier template for new repositories.
+- [infra](https://github.com/dan-petty/infra): tested infrastructure templates, with OpenTofu modules for EKS, AKS and GKE, 32 Helm values templates, and Ansible roles for k3s.
+
+- [github-workflows](https://github.com/dan-petty/github-workflows): 17 reusable GitHub Actions workflows, with secret scanning, Trivy scans and build provenance.
 
 - [Technoscaper](https://technoscaper.danielpetty.com/): a 3D world of technology to explore in the browser, with real places, networks and machines.
 
