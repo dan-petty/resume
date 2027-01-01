@@ -16,6 +16,7 @@ Read the resume:
 | `markdown/Header.j2.md` | The template of the head of `README.md`: the title, the link to the PDF and the contact lines. |
 | `build/` | The PDF and the Typst source that RenderCV writes. Git does not hold this folder. |
 | `Makefile` | The build commands and the RenderCV version. |
+| `.devcontainer/devcontainer.json` | The dev container. Its image has `uv`, `make`, `gitleaks` and `pre-commit`, so the build and the hooks work in it with no more installs. |
 | `.github/workflows/publish.yml` | The job that builds the PDF of a release and attaches it. |
 | `.github/workflows/lint.yml` | The check of the workflows, the shell scripts and the Renovate config, from dan-petty/github-workflows. |
 | `.github/scripts/profile-sync-issue.sh` | The script that opens the issue "Sync LinkedIn and Dice to <tag>" for a release that changes the text of the resume. |
@@ -24,7 +25,7 @@ RenderCV reads a template from a folder `markdown/` next to `resume.yaml` before
 
 ## Build
 
-The build uses the `rendercv` command of `PATH`, which the devtools image holds. On a host with no such command, the build needs [uv](https://docs.astral.sh/uv/) and runs the fixed version of RenderCV.
+The build uses the `rendercv` command of `PATH`, which the image of the CI jobs holds. On a host with no such command, the build needs [uv](https://docs.astral.sh/uv/) and runs the fixed version of RenderCV.
 
 ```bash
 make resume   # write build/daniel-petty-resume.pdf and README.md
