@@ -25,7 +25,7 @@ RenderCV reads a template from a folder `markdown/` next to `resume.yaml` before
 
 ## Build
 
-The build uses the `rendercv` command of `PATH`, which the devtools image holds. On a host with no such command, the build needs [uv](https://docs.astral.sh/uv/) and runs the fixed version of RenderCV.
+The build uses the `rendercv` command of `PATH`, which the image of the CI jobs holds. On a host with no such command, the build needs [uv](https://docs.astral.sh/uv/) and runs the fixed version of RenderCV.
 
 ```bash
 make resume   # write build/daniel-petty-resume.pdf and README.md
